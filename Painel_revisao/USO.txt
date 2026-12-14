@@ -1,0 +1,13 @@
+Prévia interativa de um lote
+
+Na raiz do projeto, execute:
+python Painel_revisao/painel.py entregas/NOME_DO_LOTE --port 8876
+
+Abra http://127.0.0.1:8876/ no mesmo computador. Use outra porta para manter dois lotes abertos ao mesmo tempo. A janela ou processo do servidor precisa continuar em execução. A fila e as legendas ficam em projeto/revisao.sqlite do lote.
+
+O painel lê delivery_manifest.json e os arquivos de cada pasta de corte. Ao preparar novos previews, inclua projeto/painel.json com uma entrada por número de corte. Veja o exemplo em entregas/Piraci_Reforma_Reedicao_5/projeto/painel.json. Preencha caption com a legenda do post. Configure profile, profileName, channels, date com fuso e collabs segundo a programação combinada. Para agendamentos existentes, preencha posts com os IDs e links reais de cada rede e status com o estado consultado. Em um lote novo, use posts vazio e status "Para revisar". Sem programação definida, a revisão editorial continua disponível.
+
+Pedir ajuste vale para o corte inteiro. Marque Incluir ponto do vídeo quando quiser registrar o segundo atual. Em Horário de publicação, mantenha o horário combinado ou escolha dia e horário na grade habitual ou em horário extra, em Brasília. O trabalhador processa um pedido por vez neste lote. A edição volta para revisão humana. Salvar legenda altera a cópia local. Aprovar e agendar autoriza o envio da versão atual para o mLabs. Os detalhes da execução ficam em projeto/pedidos_revisao. Se o computador desligar no meio de um envio, confira o calendário antes de fazer outra tentativa.
+
+Troca de trecho no Café com Ferri, Express e Allu (26/11/2026)
+Em Pedir ajuste, escreva “troque esse corte”. O painel lê o bruto daquele cartão, exclui intervalos já usados nas EDLs locais, transcreve janelas do episódio e solicita ao editor a seleção de uma nova fala. O FFmpeg do projeto renderiza uma revisão local e o gerador de imagens usa o frame do trecho e a capa matriz. A seleção editorial e o gerador de capa usam o login do Codex. A coluna de status acompanha a fila e a nova versão aparece em Pronto para rever. A pasta da revisão é registrada no banco revisao.sqlite junto com a legenda. O arquivo anterior permanece recuperável. Aprovar e agendar continua sendo uma ação separada.

@@ -1,0 +1,22 @@
+MAPA VIGENTE — 09/11/2026
+As regras editoriais V2 valem para TODOS. Guias antigos são históricos onde divergirem deste mapa e do AGENTS.md raiz. Não seguir caminhos C:/Users/win dos guias antigos: localizar recursos dentro deste pacote.
+1 Chora no Banho: Formatos_1_a_5/guias/ (guia formato1), fontes/ e logos/. Referência exemplos/formato_1 e referencias/capa_formato_1.jpg. Montserrat Bold ASS60, branca, centro540,960; sombra +3,+4 blur3; logo circular170 em850,68. Capa serifada branca/bege #F2D4AC, ambiente âmbar natural. Guia aprovado exporta30fps; não confundir com60fps dos demais.
+2 Café com Ferri: Helvetica Compressed ASS62 branca; sombra100%, +4,+6 blur1.5; @ Helvetica Bold39 em540,1032; legenda540,960. 1080x1920 60fps. Fontes/logos/ASS em Formatos_1_a_5. Atualização final do guia substitui parâmetros antigos de sombra e30fps.
+3 Minimal: herda2; logo494x55 em293,1570, Formatos_1_a_5/logos/formato_3_Minimal.png.
+4 Express: herda2; logo494x150 em293,1523, Formatos_1_a_5/logos/formato_4_Express.png.
+5 Allu: herda2; logo277x113 em402,1541, Formatos_1_a_5/logos/formato_5_Allu.png. Não voltar ao tamanho antigo nem SVG escuro.
+2/3/4/5 CAPA: Usar Formatos_1_a_5/referencias/capa_cafe_com_ferri_aprovada_2026-11-30.png como matriz visual permanente do Café com Ferri, dos patrocinadores e das capas de tela dividida que herdam o formato 2. Aplicar a cada frame e título a tipografia alta, pesada e muito condensada da matriz, a entrelinha, a escala e a posição do bloco, as primeiras linhas brancas, o destaque azul e o sublinhado de pincel. Preservar a composição e o acabamento fotográfico. A pose pode variar. Conferir lado a lado com a matriz antes da entrega. Alterar o padrão somente por ordem explícita do usuário. Pessoa de um lado, título condensado branco/azul e sublinhado do outro, sem logo de patrocinador. Pilotos antigos não autorizam redesenho.
+6 Longevidade: Agente_Formato_6_Longevidade/guias e referencias. Montserrat Bold ASS75 (tamanho15 visual), branca, centro540,960, sombra +3,+4 blur3; logo345x104 em665,60;60fps. Capa serifada branca/azul itálico, filete azul. Usar assets/fontes e logo desse subpacote.
+7 Tela Dividida: outputs/Formato 7 - Tela Dividida.txt e outputs/Piloto_Formato_7_Tela_Dividida. Foto1080x960 acima e vídeo1080x960 abaixo; sem bordas/blur/distorção. Legenda do2 em540,960 e @540,1032; rostos abaixo sem sobrepor. Capa do2;60fps.
+8 Nexus: Nexus_assets contém Inter_18pt-SemiBold.ttf e Surgena-Bold.otf. Inter ASS67 amarelo #F4C70F em540,960; sombra preta100% +3,+4 blur3. Logo Nexus largura visível231, centro348px acima da base, sombra65% +2,+3 blur3.60fps. SEM BLOXtrade, mesmo que apareça em piloto histórico. Referência atual sem BLOX: outputs/Nexus_Talk_Formato_8_Piloto/02_Vibe_coding/Nexus_Logo_Sombra.mp4. Capa editorial oficial em01_IA_nas_empresas/capa_editorial.png: branco/turquesa, Surgena Bold, rosto natural. Topo do cabelo abaixo de y300 e área segura3:4/1:1. Capa no primeiro quadro (1/60s), sem mudar áudio/duração.
+Em todos: foto distinta por corte, rosto real, áudio original, transcrição correspondente. Os vídeos e ASS de referência têm tempos específicos; não reutilizar sua EDL em outro episódio.
+
+CAMADA YOUTUBE — incorporada em09/11/2026
+Não é um novo formato visual nem altera os oito formatos aprovados. Roteamento e precedência em YouTube/LEIA_PRIMEIRO.md; contexto completo em CONTEXTO_YOUTUBE_PARA_O_AGENTE.md. Café com Ferri e Chora no Banho têm bases diferentes. YouTube de Nexus/Longevidade, formatos patrocinados, horizontal, duração acima59s e política dependem das decisões indicadas em YouTube/DECISOES_PENDENTES.md. Música exclusiva de Musicas_YouTube/catalogo.csv; entrega para revisão como padrão, sem upload/agendamento automático.
+
+ATUALIZAÇÃO DO USUÁRIO — 10/11/2026 — VÍDEOS CAFÉ COM FERRI E PATROCINADORES
+Sem degradê artificial ou faixa preta adicionada na base do vídeo. Usar recorte inteiramente dentro da imagem original, mantendo quem fala em quadro e a boca livre das legendas. Preservar logos, sombras das legendas e as capas aprovadas; esta preferência trata do acabamento do vídeo.
+
+Nexus Talk — atualização de 03/12/2026: máximo de 1min20 por corte no arquivo final.
+
+Café com Ferri e formatos que herdam sua capa: aplicar a referência permanente de qualidade do Brava em Formatos_1_a_5/referencias/capa_brava_qualidade_aprovada_2026-12-03.png junto à matriz de 30/11, conforme AGENTS.md (03/12/2026).

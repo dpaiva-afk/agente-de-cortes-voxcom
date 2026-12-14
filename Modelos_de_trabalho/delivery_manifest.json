@@ -1,0 +1,44 @@
+{
+  "modelo": true,
+  "programa": "",
+  "episodio": "",
+  "link_episodio_youtube": "",
+  "decisoes_aplicaveis": [],
+  "conferencia_publicacoes": {
+    "fonte": "",
+    "data_consulta": null,
+    "data_coleta": null,
+    "cobertura": "",
+    "limites": ""
+  },
+  "cortes": [
+    {
+      "codigo": "",
+      "titulo_de_trabalho": "",
+      "pasta": "",
+      "formato": null,
+      "destinos": [],
+      "trechos_do_bruto": [{"inicio": "", "fim": ""}],
+      "duracao_final_seg": null,
+      "trilha_instagram": "",
+      "trilha_youtube": "",
+      "texto_atribuicao": "",
+      "convidado": "",
+      "falantes": [],
+      "primeira_frase": "",
+      "ultima_frase": "",
+      "eixo_do_momento": "",
+      "publico": "",
+      "texto_abertura_short": "",
+      "arquivos_projeto": {
+        "edl": "projeto/edl.json",
+        "voz_sem_trilha": "projeto/voz.wav",
+        "legendas": "projeto/legendas.ass"
+      },
+      "riscos_com_minutos": [],
+      "risco_eleitoral": "nao_verificado",
+      "limitacoes_revisao": [],
+      "estado": "modelo_nao_preenchido"
+    }
+  ]
+}

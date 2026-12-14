@@ -1,0 +1,39 @@
+AGENTS.md
+LEIA-ME_PRIMEIRO.txt
+exemplos\formato_1\capa_reels.png
+exemplos\formato_1\corte_editado.mp4
+exemplos\formato_1\legendas.srt
+exemplos\formato_1\transcricao.txt
+exemplos\formato_2\capa_reels.png
+exemplos\formato_2\corte_editado.mp4
+exemplos\formato_2\legendas.srt
+exemplos\formato_2\transcricao.txt
+exemplos\formato_3_Minimal\capa_reels.png
+exemplos\formato_3_Minimal\legendas.srt
+exemplos\formato_3_Minimal\piloto_minimal.mp4
+exemplos\formato_3_Minimal\transcricao.txt
+exemplos\formato_4_Express\capa_reels.png
+exemplos\formato_4_Express\legendas.srt
+exemplos\formato_4_Express\piloto_express.mp4
+exemplos\formato_4_Express\transcricao.txt
+exemplos\formato_5_Allu\capa_reels.png
+exemplos\formato_5_Allu\legendas.srt
+exemplos\formato_5_Allu\piloto_allu.mp4
+exemplos\formato_5_Allu\transcricao.txt
+fontes\Helvetica-Bold.ttf
+fontes\Montserrat-Bold.ttf
+fontes\helvetica-compressed-5871d14b6903a.otf
+guias\Formato 1 - CHORA NO BANHO.txt
+guias\Formato 2 - CAFÉ COM FERRI.txt
+guias\Formato 3 - Minimal.txt
+guias\Formato 4 - Express.txt
+guias\Formato 5 - Allu.txt
+legendas_modelo\formato_1.ass
+legendas_modelo\formato_2_a_5.ass
+logos\chora_no_banho_original.png
+logos\chora_no_banho_video.png
+logos\formato_3_Minimal.png
+logos\formato_4_Express.png
+logos\formato_5_Allu.png
+referencias\capa_formato_1.jpg
+referencias\capa_formatos_2_a_5.jpg

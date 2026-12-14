@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.env*
+*.sqlite*
+entrada/
+entregas/
+Musicas/
+Modelos/
+Ferramentas/
+**/runtime*/
+*.mp4
+*.wav
+*.mp3
+*.log

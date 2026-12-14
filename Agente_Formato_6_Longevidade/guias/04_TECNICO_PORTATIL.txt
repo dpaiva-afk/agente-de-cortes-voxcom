@@ -1,0 +1,11 @@
+IMPLEMENTAÇÃO PORTÁTIL
+Todos os caminhos partem da raiz desta pasta. Não usar caminhos C:/Users/win da máquina de origem.
+Fonte: assets/fontes/Montserrat-Bold.ttf. Logo: assets/logo_longevidade_branca.png. ASS exemplo: referencias/legendas_aprovadas.ass.
+Ferramentas opcionais: python ferramentas/srt_para_ass.py entrada/revisada.srt entregas/legendas.ass
+O utilitário só converte legendas já revisadas; não transcreve nem seleciona ou enquadra vídeos.
+FFmpeg deve ter filtro ass/libass e libx264. Localizar executável local ou instalar conforme permissões. Usar diretório de trabalho na raiz para simplificar caminhos com espaços e letras de unidade.
+Depois de recortar/reformatar o vídeo para1080x1920, aplicar logo scale=345:104 e overlay=665:60, depois ass=entregas/legendas.ass:fontsdir=assets/fontes. Não aplicar a logo antes de crop/scale final. Exportar fps60,pix_fmt yuv420p,libx264 CRF17,preset fast,AAC256k48k,movflags +faststart.
+Os crops dependem de cada cena. Não há crop universal nem offsets fixos de episódio no pacote. Adapte o render para o bruto atual e para continuidade do áudio. Não usar o vídeo já legendado como base de novas legendas.
+Sombra em camada separada preta opaca no centro543,964,blur3,bord0,shad0; texto branco no centro540,960. Estilo ASS Montserrat75,Bold=-1,Alignment5,PlayRes1080x1920. Manter texto nítido.
+Mix: referência voz-16LUFS/TP-2, música-31LUFS/TP-9 antes de sidechain. Ajustar por escuta. Evitar normalizar separadamente pequenos pedaços de fala e causar oscilação. Não converter número de fonte entre editores sem comparar com piloto.
+Se o editor ignorar fontsdir, verificar nome interno Montserrat, peso Bold, fonte instalada e log de substituição. Para manter qualidade da capa, conferir resolução final exata após geração.

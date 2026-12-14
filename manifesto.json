@@ -1,0 +1,362 @@
+[
+  {
+    "arquivo": ".gitattributes",
+    "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+  },
+  {
+    "arquivo": ".gitignore",
+    "sha256": "26107a3b5fb7f61be3658fa9d607f5a8416e727a4ecb3e67aad510e4dacfa841"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/00_COMECE_AQUI.txt",
+    "sha256": "d61ce00f3d3746e984fc05f1a3034b7442538b4eebf1b70f60f9879a144e9d48"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/01_PROMPT_PARA_INICIAR.txt",
+    "sha256": "7b7c1bb03af4b53081539c7db09fbea27d18682487a3441ba900399aee101b35"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/AGENTS.md",
+    "sha256": "59c81b9080176c4a11412581818a3f56e12b6c2a0ded5e028f3d916cb4bba2c3"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/ferramentas/srt_para_ass.py",
+    "sha256": "5bd250064fb337945b93ba8b8f475db05c6643181892110d504def00ae13f2a1"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/guias/01_PADRAO_APROVADO.txt",
+    "sha256": "b8c7dbb17d2d6f7a1a776e16e9ee118b61dd1c98392ff22d8e5a01a06c2718f6"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/guias/02_FLUXO_E_REVISAO.txt",
+    "sha256": "e50723bddf46ad761d99f1b9b1ad0fb3acf578f9092eb3f01adf8580f7e1bcff"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/guias/03_CAPA_E_PROMPT.txt",
+    "sha256": "048203130e3c5bc5bcc184b04e41319462d81b749987f04f15fbb89c0b2409ba"
+  },
+  {
+    "arquivo": "Agente_Formato_6_Longevidade/guias/04_TECNICO_PORTATIL.txt",
+    "sha256": "cb9d660bdb934a8fba0b04c050d8d3e50feee36fd85c4209f6bb2d16c5338d58"
+  },
+  {
+    "arquivo": "AGENTS.md",
+    "sha256": "8f60ca9ab51908b56eb1a0464f26014802e575874bddf0f2aceaa877788ccb62"
+  },
+  {
+    "arquivo": "COMECE_AQUI.txt",
+    "sha256": "9879bc39d11a2e2bda95707c9cdc9ebba26d03725238b814c1828678b6168ee5"
+  },
+  {
+    "arquivo": "CONTEXTO_YOUTUBE_PARA_O_AGENTE.md",
+    "sha256": "a46249c769a23f211f96debb1a94212fb17e50ed98acdabb89f9de0cc8ca0394"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/CICLO_REVISAO.txt",
+    "sha256": "91bfd3cd69c04c47d8db672a4ed00222e672b3949f93389a958767ec5cf37157"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/CONTRATO_RELATORIO.json",
+    "sha256": "acff28af6a3444901b711d4a8cdd2a0c5ac5dd05af5344b2634527e2d59b10b4"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/FLUXO.txt",
+    "sha256": "d5ac95d46807b044584a3a6025664ebfd27054c5f696f6e71c7efc824fc8f0ac"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/instalar_ponte.py",
+    "sha256": "850de1323cfe5030c314c2eb1bb6b1ff864a5069518ccea4f76aee5a0caa611a"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/media_mcp.py",
+    "sha256": "9035d57af74e17796cce1499addf7372bd4cb02ef75f1d6df34113996d5afdcd"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/OPERAR_NO_T3.txt",
+    "sha256": "c1237f9a5d3c3c383774b7cb63e5d5d7062ae94e5f47580c245b7847d3f8502f"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/preparar_midia.py",
+    "sha256": "3f9f9d6c668c2e0aac385e427dfdf7b5638b97a9850de2a3ed1a8712c1fc0747"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/PROMPT_INICIAR.txt",
+    "sha256": "af0eb461b6280a242455f9b35518120faeecc0bd9dff692c6d1d0efac7fe76b5"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/PROMPT_REVISOR.txt",
+    "sha256": "734f9b624813d4675c7fea723a714c2c2012c1465c8944c58c4cfeb1979bb3f6"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/PROMPT_REVISOR_NATIVO.txt",
+    "sha256": "3e8b5236ab6e00b9302ee67aaa2ee855cb4ef0c8b3852bd9eb33267b8557c770"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/qa.py",
+    "sha256": "4633fc77c5bc728b0dd4e500ab48b963a7f8200913481cd03c7810c620bd55f7"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/retorno_editor.py",
+    "sha256": "a7dcbe385ca5356ad71e7ab64d809f81c39d25193c7b448a847800aa956d8db8"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/rodar_no_t3.py",
+    "sha256": "77924ba8adaf68d5ce4e5ff3a2595dac57c54626352c9aef98c01a1eef678bc2"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/testar_portao.py",
+    "sha256": "82022723513860e2593839ade0a4c71944ce415cacffabf4c8acd88598a79035"
+  },
+  {
+    "arquivo": "Fluxo_T3_VOXCOM/testar_retorno.py",
+    "sha256": "a2722c6001af03e4f3d79d95259014881a21ee2b2fa82ad17cedabccad0978ec"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/AGENTS.md",
+    "sha256": "bbe136a766e8b92cd2ac6f47b4152618c07fede712899653e11eba87c02b6d5d"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/guias/Formato 1 - CHORA NO BANHO.txt",
+    "sha256": "e8bfc1f2288a70d91895fc1c68960fe4329d2dc900d3afff92464640b8f7e9e6"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/guias/Formato 2 - CAFÉ COM FERRI.txt",
+    "sha256": "aa3e40e541fd0bffec31f66f6f94e987328a77f685de245ef196824e38206af3"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/guias/Formato 3 - Minimal.txt",
+    "sha256": "8478b80a9a4b0f67c419ddbebcb80d3cee84000508325ae79f9b56121f742221"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/guias/Formato 4 - Express.txt",
+    "sha256": "7a18223c8d742d0af013d6eb5fde657c8ec224c175f960ea039006053b48706c"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/guias/Formato 5 - Allu.txt",
+    "sha256": "404443c9b04eddd713f8d9c0735077574611d21600b2375dcac21db239a419f1"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/INDICE.txt",
+    "sha256": "2a05fca88d178041085600a4abe1ca15ae4402c092a57aaa94d75adf4368952b"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/legendas_modelo/formato_1.ass",
+    "sha256": "08684828d8f77cc1d95b4de5126d9c9f8f2b454ba654c6f51aad256d7dcd99fe"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/legendas_modelo/formato_2_a_5.ass",
+    "sha256": "1eb05c0d5928b85dcc787a3a2fc13480241b9d85bd2d7656b51ecc3b5dfc43f7"
+  },
+  {
+    "arquivo": "Formatos_1_a_5/LEIA-ME_PRIMEIRO.txt",
+    "sha256": "6132d62d5c7a7fd39bd445bcdc3607f9d4a550401fd67b0a5e29af23cd1099d1"
+  },
+  {
+    "arquivo": "FORMATOS_VIGENTES.txt",
+    "sha256": "24325ac61c4549c30073b0d3a7f53c1dcf58773ec713a779164d72e39bb2f996"
+  },
+  {
+    "arquivo": "FORMULA_EDITORIAL_2026-11-09.txt",
+    "sha256": "47193b9b1320a2cb6122e7ec83795ba6613543a3697e68bc0fb0d6e7d23bcf2a"
+  },
+  {
+    "arquivo": "iniciar_fluxo_t3.cmd",
+    "sha256": "e01ef0559be4292875c89e7a45d893dad6f5d61d67b2723a46558ebdb3f3c389"
+  },
+  {
+    "arquivo": "INSTALACAO.txt",
+    "sha256": "67fb795d07148301ee6ea48d525a6438a71b885a3ddba5e6a0aff6de540e2874"
+  },
+  {
+    "arquivo": "Modelos_de_trabalho/candidatos.csv",
+    "sha256": "8e29c09b628e8d2b6cbc4d39563e8d95edb2d64505dea911aa8732ff52513612"
+  },
+  {
+    "arquivo": "Modelos_de_trabalho/delivery_manifest.json",
+    "sha256": "658297cab9d5661be1a01fe23e2fd9cbf02ee4e5d3b3d825e4f363b5476a37c6"
+  },
+  {
+    "arquivo": "Modelos_de_trabalho/edl.json",
+    "sha256": "74c5540ede98ddac6e3d306fe9eeffd5ad96912ff8d77c6508e7bd398bcc5943"
+  },
+  {
+    "arquivo": "Modelos_de_trabalho/resultados.csv",
+    "sha256": "9b0900bf58ee50545efa63e0aead612d40228bc32f2b0638ae0c92f07c896f68"
+  },
+  {
+    "arquivo": "Modelos_de_trabalho/revisao.txt",
+    "sha256": "c0cf883c5131e30101dcb1317299357733c227640a85fc3b85eeeaf7ba56e8c6"
+  },
+  {
+    "arquivo": "Nexus_assets/legendas.ass",
+    "sha256": "3ce9797aea4cacc443d75cb289143f72cab93611c17183f0d891e71337537eac"
+  },
+  {
+    "arquivo": "outputs/Formato 6 - Longevidade.txt",
+    "sha256": "b8c7dbb17d2d6f7a1a776e16e9ee118b61dd1c98392ff22d8e5a01a06c2718f6"
+  },
+  {
+    "arquivo": "outputs/Formato 7 - Tela Dividida.txt",
+    "sha256": "53811c722aca4b268da40fdedbde9fdae655a024117f3b58f93307d1fb16461b"
+  },
+  {
+    "arquivo": "Painel_revisao/ajuste_visual.py",
+    "sha256": "c939f805ed81cef85c4833813776889fd58a4e41f79b9c2234c48f374929e9b4"
+  },
+  {
+    "arquivo": "Painel_revisao/edicao_local.py",
+    "sha256": "1b0b8fe188f3308d5b9d8941620b86259db1b972e2361b4df892d3a09f3adbef"
+  },
+  {
+    "arquivo": "Painel_revisao/grade.py",
+    "sha256": "39975b40870a6b4903a1af96f6a07413ccbbccb3eccf900b151930d7f9cdc39e"
+  },
+  {
+    "arquivo": "Painel_revisao/index.html",
+    "sha256": "781c0ed989725a1ad45452d57fb4b6f28e1270ac43aebe3e24c7deeadde3f254"
+  },
+  {
+    "arquivo": "Painel_revisao/mlabs_local.py",
+    "sha256": "e05ede2d81556d67e7de52acd2a4e62673a6a6598f00591393fc65b5d9d567e3"
+  },
+  {
+    "arquivo": "Painel_revisao/painel.py",
+    "sha256": "ed999148acbc47370f3ba43abd988643dbb28bc3e8df7f4b5525e075c485862a"
+  },
+  {
+    "arquivo": "Painel_revisao/programas.json",
+    "sha256": "5f5634a53b0807c63fff02595244657eebd2ab352033c7673c1672caa828703a"
+  },
+  {
+    "arquivo": "Painel_revisao/render_cafe.py",
+    "sha256": "5a14c62cdb4ef1b7ecc392f30664c09c7e809313325b6c228e281c5ff4f8730a"
+  },
+  {
+    "arquivo": "Painel_revisao/substituir.py",
+    "sha256": "a2a41a471c6ed3e630b928a544c6c4b11e61cca23cce4c9587ca38a7ca37a167"
+  },
+  {
+    "arquivo": "Painel_revisao/teste_troca_real.py",
+    "sha256": "70df6fb0b9c68218605c52b2422381e1de5bdaf6fd5a8e7a7372b810d18fbfc5"
+  },
+  {
+    "arquivo": "Painel_revisao/USO.txt",
+    "sha256": "d224eb0e91abedcd64df19ab969762b2879bf051bb4df14808f051c73da55a2b"
+  },
+  {
+    "arquivo": "producao/cafe/compor_matriz_langhi.py",
+    "sha256": "e50942fa6cc9f9efbdcc9ec5cc70becb8cbafae85cd45d9dfd7156ed27af8c3c"
+  },
+  {
+    "arquivo": "producao/cafe/finalizar.py",
+    "sha256": "3c3977305b58842c20d8310412b6aea0cb59709d595b67dc0324c0da4a92844d"
+  },
+  {
+    "arquivo": "producao/cafe/frases.py",
+    "sha256": "e7da9f64f7a8e7190cb9c762e2bf2789a2975fc86a86a299eb8da4d85e66065d"
+  },
+  {
+    "arquivo": "producao/cafe/medir_trocas_reais.py",
+    "sha256": "a14efc06c74bf341c222ae7d53baa4fc1709e26faabad03bdbe8af4594d3178d"
+  },
+  {
+    "arquivo": "producao/cafe/montar.py",
+    "sha256": "7329c17937f1a838a120f85a03632bf63c256a4455bf594571ac0e3c6a66604f"
+  },
+  {
+    "arquivo": "producao/cafe/refinar.py",
+    "sha256": "b78c549fc4015b53420188b15e009864bb7167036de298958fc81e158899cd8f"
+  },
+  {
+    "arquivo": "producao/cafe/render.py",
+    "sha256": "146788151afdf039dd07fb248fcba82de25fac6eb4cb0703f53b6c4a43e80412"
+  },
+  {
+    "arquivo": "producao/cafe/seguir_fala_audiovisual.py",
+    "sha256": "36cb143ecbb648015cd33678e0797e5bd63cef698db46047e919992d200ab0a4"
+  },
+  {
+    "arquivo": "producao/cafe/transcrever.py",
+    "sha256": "a02e8eabf855657f2fd9fac5573bb66947cf16df883cc939011a01cc31a9e6fc"
+  },
+  {
+    "arquivo": "producao/nexus/alinhar.py",
+    "sha256": "541468cfd1c94a757d252ed1d8e2aaa3c806449865c6a60f3563179490f14a87"
+  },
+  {
+    "arquivo": "producao/nexus/camera.py",
+    "sha256": "902f44e57e2b9aecad56b715eb50b74d84e2b337abefb0c989fe8e7b7503e093"
+  },
+  {
+    "arquivo": "producao/nexus/capas.py",
+    "sha256": "99e82063c02da5747e4a2b48d7e4e0e14cf5adcc2750c9115f7d22b1d7c11741"
+  },
+  {
+    "arquivo": "producao/nexus/conferir.py",
+    "sha256": "fc8b5fb4d057fcb50f5aae44cdd3f4c4645f39b3186a4bed58f7ea30dae93428"
+  },
+  {
+    "arquivo": "producao/nexus/grafia.py",
+    "sha256": "bbfbe29cf4b759568e25aa5c5857e43e97f264dc587aef69cd2c9a1904c67e2f"
+  },
+  {
+    "arquivo": "producao/nexus/lote.py",
+    "sha256": "5cb4d6f6b79c015b7dc46e825c0c0914db0bc38c92102b353d17a5d756ecd0f3"
+  },
+  {
+    "arquivo": "producao/nexus/produzir.py",
+    "sha256": "572cb48626cfd00ed26b197c26354ef650690a412e601069c399342472a8e7ae"
+  },
+  {
+    "arquivo": "producao/nexus/refinar_asr.py",
+    "sha256": "14fb26eb4ffca1a1f5c65bbfe05e66581e7ecea3ee1fd4b061ca7ea5f1ca5da3"
+  },
+  {
+    "arquivo": "producao/nexus/revisar_trocas.py",
+    "sha256": "e14838b3e3236217926b34cb3008e4847198e82c2d60f78d1ce10c2d77a88155"
+  },
+  {
+    "arquivo": "producao/nexus/transcrever.py",
+    "sha256": "5c4b428373be15420785ca8342b4f96fe7236864511b94110ef83715566d97f1"
+  },
+  {
+    "arquivo": "PROMPT_DE_ATUALIZACAO.txt",
+    "sha256": "2b229e92330dc7df3f5f2304a61e9ccf3a1a3ed4a25bf6ecbc8871e5b79a68c9"
+  },
+  {
+    "arquivo": "PROMPT_PARA_INICIAR.txt",
+    "sha256": "2ecc043504250e7557c4c1561afa82ca474d859537bb9d451994564a407eee0a"
+  },
+  {
+    "arquivo": "README.md",
+    "sha256": "0755b70f05aafdc7e5418f0f8b38bee7239c206632e225a21d2907ad4db4cc50"
+  },
+  {
+    "arquivo": "requirements.txt",
+    "sha256": "0602513ae9bfdec4560f7fd7170da565f02bb570b12ef62d0fbeebe1a4ed40a9"
+  },
+  {
+    "arquivo": "transcrever.cmd",
+    "sha256": "8395637e6f6f7527d25ec0a3401a04903c59392d2c8366fef4338c6d8c5e2409"
+  },
+  {
+    "arquivo": "transcrever.py",
+    "sha256": "fbc83864a880c0421852ae0dfe71e6f23436e55d4bc31dd2aee4d6df1eb781dc"
+  },
+  {
+    "arquivo": "verificar_pacote.py",
+    "sha256": "7caa79c90e89984545556541750331c5a176078d1f2846397e4afe7c6a5f92c9"
+  },
+  {
+    "arquivo": "YouTube/BANCO_DO_CANAL.md",
+    "sha256": "4533389a972613ce50881d45ed0e79b741700bfd6c9501d31eb4d2a054b85671"
+  },
+  {
+    "arquivo": "YouTube/DECISOES_PENDENTES.md",
+    "sha256": "bcef2cb6b0abbdd6fd725d95981ff215bff9132774aeb571578d1c90e9f4381c"
+  },
+  {
+    "arquivo": "YouTube/LEIA_PRIMEIRO.md",
+    "sha256": "db804ac12bad30dd313ccdeb619df9f1f59922d3245b170cffa08812f0ca440d"
+  }
+]

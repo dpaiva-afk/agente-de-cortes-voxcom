@@ -1,0 +1,37 @@
+DOCUMENTAÇÃO PORTÁTIL — CINCO FORMATOS APROVADOS
+Atualizado em26/10/2026. Todos os cinco formatos estão aprovados.
+
+COMO USAR EM OUTRO PC
+1. Extraia este ZIP em uma pasta de projeto. Abra essa pasta no Codex, ou forneça os guias e exemplos ao editor que usar.
+2. Leia o guia do formato e veja o vídeo de exemplo correspondente. As atualizações vigentes prevalecem sobre descrições históricas.
+3. Instale as fontes da pasta fontes no novo PC, conforme sua licença. Helvetica é proprietária: os arquivos são uma cópia das fontes usadas neste computador para sua migração; não são uma licença nem autorização de redistribuição. Não substitua a família silenciosamente.
+4. Copie os novos vídeos brutos e sua biblioteca de músicas para o novo PC. Eles NÃO estão neste pacote. A antiga pasta se chamava Músicas de fundo-20261026T141331Z-1-001/Músicas de fundo. Se precisar de trilha, forneça arquivos autorizados.
+5. Informe quantidade e formato. Chora no Banho usa Formato1 por padrão; perguntar apenas o que faltar. Temas devem ser apresentados antes quando solicitado. Nunca reutilize tempos ou enquadramentos do episódio de exemplo.
+6. As referências a C:/Users/win ou às pastas antigas nos guias/AGENTS são históricas. Neste pacote, use guias/, exemplos/, logos/, fontes/, referencias/ e legendas_modelo/. Ajuste caminhos de fontes e mídia no novo computador.
+
+FORMATOS
+1 — CHORA NO BANHO: Montserrat Bold; logo circular superior direita; capa quente serifada com branco e bege#F2D4AC. Padrão aprovado1080x1920,30fps.
+2 — CAFÉ COM FERRI: Helvetica Compressed; assinatura@cafecomferri.cast; capa condensada em caixa alta, branco e azul, pessoa de um lado e título do outro. Atualização1080x1920,60fps.
+3 — MINIMAL: Formato2 com logo Minimal494x55, posição293,1570.
+4 — EXPRESS: Formato2 com logo Express494x150, posição293,1523.
+5 — ALLU: Formato2 com logo Allu clara e ponto verde277x113, posição402,1541. Este é o tamanho final aprovado após as duas reduções.
+Coordenadas em pixels na tela1080x1920. Escalar proporcionalmente. Minimal precisa recortar margens transparentes do PNG original: crop616:69:231:178 antes de redimensionar. Express e Allu usam o PNG completo. Logos presentes durante todo o vídeo, sem deformar. A capa dos formatos2,3,4,5 é a mesma identidade e não recebe logo de patrocinador.
+
+REGRAS COMUNS
+Legendas fiéis à fala, minúsculas por padrão, preservando nomes próprios e siglas. Não usar vírgulas, pontos finais, exclamações ou reticências; apenas? em perguntas. Blocos curtos de3–5 palavras. Rever o áudio e não confiar apenas na transcrição automática.
+Enquadrar quem está falando. Conferir a câmera central pelas falas e movimentos labiais. Preservar conclusão completa, rosto e proporções. Músicas abaixo da voz, ducking e fades. Não reutilizar atribuição de falante de outro episódio.
+Capas preservam rosto e foto original. As famílias exatas das fontes das capas não foram verificadas; referências visuais incluídas são a fonte de verdade, não inventar identificação tipográfica.
+
+EXPORTAÇÃO E FERRAMENTAS
+MP4 H.264, yuv420p, proporção9:16, pixels quadrados,1080x1920, AAC48kHz,192kbps, faststart. Referência de qualidade: libx264 CRF17–19, presetfast. Formato1 usa30fps; formatos2–5 usam60fps constantes. Fontes30fps exportadas60fps não ganham movimento real adicional; preferir material nativo60fps quando disponível.
+Pode usar editor de vídeo compatível ou FFmpeg com libx264 e libass. Instale FFmpeg no novo PC; o executável não está no pacote. Para renderização automatizada, os arquivos ASS são exemplos de estilo, com texto e tempos do episódio demonstrativo: substitua integralmente os diálogos/tempos para cada episódio. Não queime legenda nova sobre vídeo já legendado; parta do bruto ou de uma base limpa.
+As cópias de exemplos servem para comparar o visual, não para gerar cortes de novos episódios. Este pacote não é um aplicativo de edição automática nem contém os brutos completos.
+
+ENTREGA
+Uma pasta por corte com corte_editado.mp4, capa_reels.png, transcricao.txt e legendas.srt; entregar também ZIP conjunto. Conferir resolução,fps,áudio,legendas,câmeras e final da fala antes de entregar.
+
+PEDIDO PRONTO PARA COLAR
+Leia a documentação nesta pasta e siga o Formato[NÚMERO — NOME]. Quero[QUANTIDADE] cortes do podcast anexado. Use os exemplos apenas como referência visual. Mantenha o estilo aprovado de legenda, capa, logo, mixagem e exportação. Analise este episódio para identificar quem fala e os melhores trechos. Entregue cada corte com vídeo, capa, transcrição e SRT.
+
+REGRA GLOBAL DE ABERTURA — aprovada em 28/10/2026
+Em todos os formatos, remover a respiração que antecede a primeira fala do corte. Iniciar junto à primeira palavra, preservando seu início completo e a naturalidade da voz. Ajustar vídeo, áudio e tempos das legendas em conjunto e conferir a abertura antes da entrega. Não aplicar um deslocamento fixo: identificar o início real da fala em cada trecho. Esta regra vale para todos os próximos cortes.

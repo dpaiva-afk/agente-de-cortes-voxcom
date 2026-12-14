@@ -1,0 +1,32 @@
+{
+  "modelo_documental_nao_e_revisao": true,
+  "estado": "pendente",
+  "provedor": "",
+  "modelo": "",
+  "data_utc": "",
+  "hashes": {},
+  "cobertura": {
+    "audio_final_integral": false,
+    "video_final_integral": false,
+    "contexto_bruto_todos_segmentos": false,
+    "legenda_renderizada_integral": false,
+    "animacao_temporal_verificada": false
+  },
+  "evidencias": {
+    "meio_audio": "",
+    "meio_video": "",
+    "meio_animacao": "",
+    "intervalos_final_segundos": [],
+    "segmentos_bruto_verificados": [],
+    "duracao_final_segundos": null
+  },
+  "transporte_validado": {
+    "plano_midia_sha256": "",
+    "audio_nativo_anexos": [],
+    "copias_temporais_inspecionadas": [],
+    "frames_fonte_inspecionados": 0
+  },
+  "ocorrencias": [],
+  "limitacoes": [],
+  "instrucao_ocorrencias": "Cada item: inicio_s, fim_s, categoria, gravidade, evidencia, correcao, voltar_ao_bruto. intervalos_final_segundos usa pares [inicio,fim]; segmentos_bruto_verificados usa índices 0..N-1 da EDL. Remover este campo na resposta real."
+}

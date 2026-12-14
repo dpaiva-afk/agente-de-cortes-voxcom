@@ -1,0 +1,27 @@
+FLUXO DE PRODUÇÃO
+1 Receber episódio, quantidade, temas/links e restrições. Não presumir quantidade. Perguntar somente o que falta. Se solicitada aprovação de temas, apresentar temas e aguardar; caso contrário avançar na produção autorizada.
+2 Inspecionar resolução, fps, áudio e duração do bruto. Não prometer nitidez inexistente na fonte. Saída60fps não cria movimento real adicional se original30fps.
+3 Transcrever com tempos. Revisar áudio de ponta a ponta de cada seleção, sobretudo nomes, negações, perguntas e sobreposições. O SRT do exemplo não é texto para novos cortes.
+4 Selecionar gancho com contexto e conclusão. Cortar a respiração antes da primeira palavra por audição e forma de onda, nunca aplicar deslocamento fixo. Evitar frases cortadas e perguntas sem resposta. Alongar quando necessário.
+5 Mapear câmera e falante por fala e movimento labial. Nos planos abertos, reposicionar o crop para a pessoa correta. Não determinar falante apenas por gestos. Preservar rosto/cabelo/queixo e evitar saltos artificiais. Se fonte só mostra reação, não fabricar sincronismo labial.
+6 Preparar legenda conforme guia: blocos3–5 palavras em geral, uma linha quando couber, sem exceder área segura. Redividir blocos longos, não reduzir fonte75. Minúsculas, nomes corretos, só ? em perguntas. Conferir cada bloco contra fala.
+7 Aplicar logo original e sombra. Conferir fonte realmente carregada nos logs; não aceitar substituição automática. Referência de posição é absoluta em1080x1920.
+8 Mixar música adequada com voz dominante, ducking, fades e sem clipping. Evitar repetir a mesma música em lote quando houver alternativas. Não extrair música do piloto; solicitar faixas quando faltar material.
+9 Escolher frame real nítido e produzir capa conforme guia03. Não transferir rosto nem headline do piloto a outro convidado.
+10 Revisar vídeo inteiro: abertura, finais, fala/câmera, legendas, logo, áudio. Validar dimensões,60fps, decodificação e capa. Se revisão for parcial, declarar o limite.
+11 Entregar pastas individuais, visualizador local e ZIP quando solicitado. Registrar episódio, entrada/saída, tema, formato e status no controle. Não contabilizar como publicado/aprovado sem confirmação.
+
+CHECKLIST POR CORTE
+[ ] Primeira palavra completa, sem respiração de entrada
+[ ] Perguntas e contexto necessários presentes
+[ ] Raciocínio concluído e última palavra intacta
+[ ] Falante correto em cada troca de câmera
+[ ] Rosto inteiro e posição confortável
+[ ] Montserrat Bold ASS75; sombra3/4 blur3, sem contorno
+[ ] Logo345x104 x665 y60; sem @ de outro programa
+[ ] Texto fiel, nomes corretos, sem pontuação além de ?
+[ ] Voz clara acima da música; fades e sem clipping
+[ ] Capa fiel ao convidado e à identidade
+[ ] MP4 1080x1920 60fps; PNG1080x1920
+[ ] Transcrição/SRT coerentes com vídeo
+[ ] Controle atualizado; limitações informadas

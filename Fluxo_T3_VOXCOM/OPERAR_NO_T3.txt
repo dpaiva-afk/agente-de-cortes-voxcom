@@ -1,0 +1,82 @@
+OPERAÇÃO COMPLETA VOXCOM — ANEXOS NATIVOS + REVISÃO QUADRO A QUADRO
+
+Atualização 02/12/2026: aplicar também CICLO_REVISAO.txt. O coordenador
+processa retorno_editor.py após cada parecer e continua correção autorizada
+até nova revisão ou bloqueio documentado. Selecionar Gemini do catálogo atual.
+
+Coordenador: Codex no projeto Agente de cortes do T3 Code.
+Atalho na raiz: iniciar_fluxo_t3.cmd --pedido "seu pedido com episódio, quantidade,
+formato e destino". Abre a tarefa no T3 com as regras deste fluxo. --verificar
+somente confere a CLI e as instruções. Nenhum lote inicia sem um pedido.
+Revisor: modelo Gemini do catálogo da instância Antigravity autenticada.
+Não trocar para outro modelo nem copiar credenciais. Não usar o Gemini CLI antigo.
+
+PARA CADA NOVO CORTE
+1. Produzir seleção/edição de acordo com os guias. Salvar todos os arquivos
+obrigatórios. Rodar qa.py preparar e preparar_midia.py, com o Python da .venv:
+  .venv/Scripts/python.exe Fluxo_T3_VOXCOM/qa.py preparar entregas/LOTE/NN_Tema
+  .venv/Scripts/python.exe Fluxo_T3_VOXCOM/preparar_midia.py entregas/LOTE/NN_Tema
+Ler pacote.json e o plano_midia.json nele referenciado.
+
+2. ENVIAR ÁUDIO REAL, NÃO CAMINHO
+Descobrir os schemas reais das ferramentas T3. A instalação testada oferece
+t3_attachment_prepare_upload, t3_thread_launch e t3_thread_send_attachments.
+Para cada audio_nativo do plano, obter upload com type=file, nome, audio/wav
+e tamanho real. Fazer POST dos bytes exatos no relativeUrl sobre o origin
+LOCAL do MCP T3. Só enviar o anexo após confirmar sucesso HTTP e tamanho.
+Não montar links assinados por conta própria. Não gravar tokens/URLs assinadas
+em arquivos de projeto, relatórios ou manifestos. Não procurar tokens de login.
+Anotar somente path, sha256, attachmentId e bytes para o relatório.
+
+3. CRIAR REVISOR GEMINI COM ANEXOS
+t3_thread_launch permite attachments e modelSelection. Descobrir o schema,
+selecionar explicitamente antigravity e Gemini e usar a raiz deste projeto.
+Até 8 anexos por envio. Se houver mais, criar thread ociosa sem message nem
+attachments; enviar lotes com t3_thread_send_attachments e instruir "apenas
+confirme recebimento; aguarde COMEÇAR REVISÃO". Confirmar cada execução antes
+do próximo envio. Enviar COMEÇAR REVISÃO só após todos os anexos terem sido
+enviados. Não anexar apenas o MP4 e presumir que isso transporta o áudio.
+O prompt do revisor é PROMPT_REVISOR_NATIVO.txt, preenchido com caminhos do
+pacote/plano, formato, regras aplicáveis e mapa de anexos (sem credenciais).
+Se a soma de imagens/contexto tornar a revisão longa, usar uma thread Gemini
+por cópia temporal, com áudio nativo da janela correspondente, e outra para
+o áudio/arco completo e contexto do bruto. Agregar os pareceres conservando
+todos os defeitos e coberturas. Nunca compactar o contexto e fingir rever
+frames que desapareceram. Uma rodada só termina com todos os pareceres.
+
+4. IMAGEM EM SEQUÊNCIA COMPLETA
+O revisor abre cada copias_temporais.path com view_file. São MP4s técnicos,
+sem áudio, a 1 fps; CADA quadro original foi preservado e dura um segundo.
+Não é amostragem de um quadro por segundo do original. Não interpolar frames.
+O segundo N de cada cópia equivale ao frame_inicial+N do original. Converter
+timestamps usando mapa_pts_original_s, especialmente quando a fonte é VFR.
+Rever TODAS as cópias, não apenas primeira/última imagem. Se o runtime resumir
+ou omitir quadros, usar voxcom-media/ver_quadros nos índices faltantes e abrir
+TODAS as imagens_para_abrir com view_file. Um caminho ou metadado não é imagem.
+Essa inspeção é quadro a quadro; não chamar de reprodução contínua a 60 fps.
+
+5. ÁUDIO NA VELOCIDADE ORIGINAL
+Ouvir os anexos nativos do final/mixagem, voz sem trilha e contexto do bruto.
+Separar silêncios no arquivo de falha de transporte. Comparar início/fim e
+TODAS as emendas com o bruto. Não completar palavra cortada por plausibilidade.
+Pausas, sílabas, estalos e ressalvas devem ser descritos com incertezas reais.
+Se não conseguir comparar imagem lenta e áudio original com precisão suficiente,
+deixar sincronismo pendente. Qualquer dúvida material impede aprovação.
+
+6. RESULTADO E CORREÇÃO
+O Gemini entrega JSON segundo CONTRATO_RELATORIO.json. Coordenador salva em
+projeto/qa_gemini/relatorio.json e inclui comprovantes reais dos anexos nativos,
+hash do plano e lista de cópias verificadas. Não promover relatório de amostragem
+a integral. Não corrigir silenciosamente texto do parecer para forçar aprovação.
+Rodar qa.py conferir. Se houver erros, Codex corrige fontes EDL/ASS e renderiza
+de novo, sincroniza TXT/SRT/capa, prepara nova versão e repete a revisão Gemini.
+Até 3 rodadas; quota, arquivos inacessíveis e dúvidas param a aprovação.
+Entregar para revisão humana, sem publicação ou agendamento automático.
+
+CADASTRO DA PONTE
+voxcom-media foi registrada somente no perfil Antigravity privado do T3.
+Ela lê mídia desta raiz e produz cópias técnicas no projeto; não acessa contas,
+não publica e não faz chamadas próprias à API Gemini. Não usa chave de API.
+Para reinstalar em outro computador, inspecionar o perfil correto e executar
+instalar_ponte.py com esse perfil; não copiar pastas de autenticação.
+Não é necessário alterar executáveis, limites, permissões ou proteções do T3.

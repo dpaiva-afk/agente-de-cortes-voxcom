@@ -1,0 +1,98 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Montserrat,60,&H00FFFFFF,&H00FFFFFF,&H00000000,&H60000000,-1,0,0,0,100,100,0,0,1,0,0,5,65,65,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.16,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}e a ideia do pirulito
+Dialogue: 0,0:00:01.16,0:00:02.16,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}partiu de quem?
+Dialogue: 0,0:00:02.48,0:00:04.44,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}a ideia do pirulito
+Dialogue: 0,0:00:04.44,0:00:05.78,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}que a gente tem um
+Dialogue: 0,0:00:05.78,0:00:06.88,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}ano Antonela tem um ano
+Dialogue: 0,0:00:06.88,0:00:07.52,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}de Ticky
+Dialogue: 0,0:00:07.82,0:00:09.18,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}quando surgiu
+Dialogue: 0,0:00:09.18,0:00:11.20,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}a história de
+Dialogue: 0,0:00:11.20,0:00:13.12,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}Ticky veio de
+Dialogue: 0,0:00:13.12,0:00:14.66,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}que a Antonela queria muito
+Dialogue: 0,0:00:14.66,0:00:16.58,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}empreender queria muito
+Dialogue: 0,0:00:16.58,0:00:18.66,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}trazer algo para
+Dialogue: 0,0:00:18.66,0:00:19.58,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}o mercado mas ela não
+Dialogue: 0,0:00:19.58,0:00:21.32,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}queria que fosse algo
+Dialogue: 0,0:00:23.00,0:00:23.92,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}ela queria que fosse
+Dialogue: 0,0:00:23.92,0:00:24.78,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}disruptivo
+Dialogue: 0,0:00:25.02,0:00:26.56,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}porque veja bem as pessoas
+Dialogue: 0,0:00:26.56,0:00:28.54,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}esperavam que ela trouxesse
+Dialogue: 0,0:00:28.54,0:00:29.00,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}o quê?
+Dialogue: 0,0:00:29.58,0:00:31.52,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}body splash make
+Dialogue: 0,0:00:32.08,0:00:33.24,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}roupa
+Dialogue: 0,0:00:33.56,0:00:34.12,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}concorda?
+Dialogue: 0,0:00:34.36,0:00:36.08,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}as pessoas esperavam isso dela
+Dialogue: 0,0:00:36.10,0:00:37.02,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}que seria o óbvio né?
+Dialogue: 0,0:00:37.02,0:00:37.66,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}o óbvio
+Dialogue: 0,0:00:37.90,0:00:39.62,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}tanto que quando foi feito
+Dialogue: 0,0:00:39.62,0:00:41.54,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}o lançamento de Ticky num
+Dialogue: 0,0:00:41.54,0:00:42.58,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}primeiro momento muita gente
+Dialogue: 0,0:00:42.58,0:00:43.36,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}se frustrou
+Dialogue: 0,0:00:43.42,0:00:44.80,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}mas peraí um pirulito?
+Dialogue: 0,0:00:45.82,0:00:46.64,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}só que em questões de
+Dialogue: 0,0:00:46.64,0:00:47.38,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}horas né?
+Dialogue: 0,0:00:47.70,0:00:48.72,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}foi a virada assim pá
+Dialogue: 0,0:00:49.06,0:00:50.64,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}viralizou e foi aquela loucura
+Dialogue: 0,0:00:50.64,0:00:52.48,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}toda ali no lançamento né?
+Dialogue: 0,0:00:53.16,0:00:54.96,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}mas então a Antonela sempre
+Dialogue: 0,0:00:54.96,0:00:56.78,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}falou beleza ó
+Dialogue: 0,0:00:56.90,0:00:58.54,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}nossa marca maravilha mas
+Dialogue: 0,0:00:58.54,0:01:00.42,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}tem que ser algo
+Dialogue: 0,0:01:00.42,0:01:01.16,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}disruptivo
+Dialogue: 0,0:01:01.54,0:01:03.46,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}que faz muito jus com
+Dialogue: 0,0:01:03.46,0:01:05.12,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}essa mente dela
+Dialogue: 0,0:01:05.12,0:01:06.94,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}de ser uma mente muito
+Dialogue: 0,0:01:06.94,0:01:07.78,Default,,0,0,0,,{\pos(543,964)\c&H000000&\alpha&H20&\bord0\shad0\blur3}criativa
+Dialogue: 1,0:00:00.00,0:00:01.16,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}e a ideia do pirulito
+Dialogue: 1,0:00:01.16,0:00:02.16,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}partiu de quem?
+Dialogue: 1,0:00:02.48,0:00:04.44,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}a ideia do pirulito
+Dialogue: 1,0:00:04.44,0:00:05.78,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}que a gente tem um
+Dialogue: 1,0:00:05.78,0:00:06.88,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}ano Antonela tem um ano
+Dialogue: 1,0:00:06.88,0:00:07.52,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}de Ticky
+Dialogue: 1,0:00:07.82,0:00:09.18,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}quando surgiu
+Dialogue: 1,0:00:09.18,0:00:11.20,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}a história de
+Dialogue: 1,0:00:11.20,0:00:13.12,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}Ticky veio de
+Dialogue: 1,0:00:13.12,0:00:14.66,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}que a Antonela queria muito
+Dialogue: 1,0:00:14.66,0:00:16.58,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}empreender queria muito
+Dialogue: 1,0:00:16.58,0:00:18.66,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}trazer algo para
+Dialogue: 1,0:00:18.66,0:00:19.58,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}o mercado mas ela não
+Dialogue: 1,0:00:19.58,0:00:21.32,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}queria que fosse algo
+Dialogue: 1,0:00:23.00,0:00:23.92,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}ela queria que fosse
+Dialogue: 1,0:00:23.92,0:00:24.78,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}disruptivo
+Dialogue: 1,0:00:25.02,0:00:26.56,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}porque veja bem as pessoas
+Dialogue: 1,0:00:26.56,0:00:28.54,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}esperavam que ela trouxesse
+Dialogue: 1,0:00:28.54,0:00:29.00,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}o quê?
+Dialogue: 1,0:00:29.58,0:00:31.52,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}body splash make
+Dialogue: 1,0:00:32.08,0:00:33.24,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}roupa
+Dialogue: 1,0:00:33.56,0:00:34.12,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}concorda?
+Dialogue: 1,0:00:34.36,0:00:36.08,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}as pessoas esperavam isso dela
+Dialogue: 1,0:00:36.10,0:00:37.02,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}que seria o óbvio né?
+Dialogue: 1,0:00:37.02,0:00:37.66,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}o óbvio
+Dialogue: 1,0:00:37.90,0:00:39.62,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}tanto que quando foi feito
+Dialogue: 1,0:00:39.62,0:00:41.54,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}o lançamento de Ticky num
+Dialogue: 1,0:00:41.54,0:00:42.58,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}primeiro momento muita gente
+Dialogue: 1,0:00:42.58,0:00:43.36,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}se frustrou
+Dialogue: 1,0:00:43.42,0:00:44.80,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}mas peraí um pirulito?
+Dialogue: 1,0:00:45.82,0:00:46.64,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}só que em questões de
+Dialogue: 1,0:00:46.64,0:00:47.38,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}horas né?
+Dialogue: 1,0:00:47.70,0:00:48.72,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}foi a virada assim pá
+Dialogue: 1,0:00:49.06,0:00:50.64,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}viralizou e foi aquela loucura
+Dialogue: 1,0:00:50.64,0:00:52.48,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}toda ali no lançamento né?
+Dialogue: 1,0:00:53.16,0:00:54.96,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}mas então a Antonela sempre
+Dialogue: 1,0:00:54.96,0:00:56.78,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}falou beleza ó
+Dialogue: 1,0:00:56.90,0:00:58.54,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}nossa marca maravilha mas
+Dialogue: 1,0:00:58.54,0:01:00.42,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}tem que ser algo
+Dialogue: 1,0:01:00.42,0:01:01.16,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}disruptivo
+Dialogue: 1,0:01:01.54,0:01:03.46,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}que faz muito jus com
+Dialogue: 1,0:01:03.46,0:01:05.12,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}essa mente dela
+Dialogue: 1,0:01:05.12,0:01:06.94,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}de ser uma mente muito
+Dialogue: 1,0:01:06.94,0:01:07.78,Default,,0,0,0,,{\pos(540,960)\bord0\shad0}criativa

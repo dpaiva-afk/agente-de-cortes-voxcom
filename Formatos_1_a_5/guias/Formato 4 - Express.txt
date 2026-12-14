@@ -1,0 +1,10 @@
+FORMATO 4 - EXPRESS
+APROVADO explicitamente pelo usuário em 26/10/2026. Usar o piloto como referência aprovada nos próximos cortes deste formato.
+Igual ao Formato 3 - Minimal, substituindo somente a logo Minimal pela logo Express oficial enviada pelo usuário. Ler também outputs/Formato 3 - Minimal.txt e outputs/Formato 2 - CAFÉ COM FERRI.txt.
+Manter capa do Formato2, Helvetica, sombra preta sem contorno, assinatura, enquadramento, áudio e mixagem. Exportar1080x1920 a60fps.
+Logo preservada em outputs/Piloto_Formato_4_Express/logo_original.png. Original RGBA3970x1206.
+Sobrepor logo branca transparente durante todo o vídeo, largura494px e altura150px, sem deformar. Posição x293,y1523 em1080x1920: centro horizontal540 e centro vertical1598, igual ao piloto Minimal. Escalar proporcionalmente. Não adicionar logo na capa.
+Piloto: outputs/Piloto_Formato_4_Express/piloto_express.mp4. Corte Richard Quem vai criar o boi? usado apenas como demonstração. Capa, transcrição e SRT na mesma pasta.
+
+REGRA GLOBAL DE ABERTURA — aprovada em 28/10/2026
+Em todos os formatos, remover a respiração que antecede a primeira fala do corte. Iniciar junto à primeira palavra, preservando seu início completo e a naturalidade da voz. Ajustar vídeo, áudio e tempos das legendas em conjunto e conferir a abertura antes da entrega. Não aplicar um deslocamento fixo: identificar o início real da fala em cada trecho. Esta regra vale para todos os próximos cortes.

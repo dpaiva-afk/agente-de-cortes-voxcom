@@ -1,0 +1,9 @@
+FORMATO 5 - ALLU
+APROVADO explicitamente pelo usuário em 26/10/2026, com logo clara e tamanho final reduzido em 30% e depois mais 20%.
+Igual ao Formato4 - Express, substituindo somente a logo pela Allu clara oficial enviada em PNG (substitui a versão SVG escura). Manter capa do Formato2, legendas Helvetica com sombra atualizada sem contorno, assinatura, enquadramento e mixagem. Exportar1080x1920 a60fps.
+Logo atual: outputs/Piloto_Formato_5_Allu/logo_original.png, enviada como 67d9a276dc5de76eb356a0a7_allu-logo_positiva_01.png. Preservar desenho, letras claras e ponto verde, transparência e proporções. Não usar a versão SVG escura anterior.
+Logo reduzida em 30% e depois mais 20% sobre o tamanho reduzido, a pedido do usuário: 277x113 em x402,y1541, centro540.5,1597.5. Preservar este tamanho atualizado e o centro original. Escalar proporcionalmente. Logo durante todo o corte; não adicionar na capa.
+Piloto: outputs/Piloto_Formato_5_Allu/piloto_allu.mp4. Usa o corte Richard Quem vai criar o boi? como demonstração. Capa, transcrição e SRT na mesma pasta.
+
+REGRA GLOBAL DE ABERTURA — aprovada em 28/10/2026
+Em todos os formatos, remover a respiração que antecede a primeira fala do corte. Iniciar junto à primeira palavra, preservando seu início completo e a naturalidade da voz. Ajustar vídeo, áudio e tempos das legendas em conjunto e conferir a abertura antes da entrega. Não aplicar um deslocamento fixo: identificar o início real da fala em cada trecho. Esta regra vale para todos os próximos cortes.

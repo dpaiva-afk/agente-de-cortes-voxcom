@@ -1,0 +1,7 @@
+Use esta pasta como projeto de cortes do podcast Longevidade. Leia o AGENTS.md, o 00_COMECE_AQUI.txt e todos os guias antes de trabalhar. Examine o piloto aprovado e a capa em referencias e confira a logo e a fonte em assets.
+
+Você vai produzir exclusivamente no Formato6 — Longevidade aprovado: Montserrat Bold tamanho15 (equivalente aprovado ASS75 em1080x1920), sombra sem contorno conforme o exemplo, logo branca no alto à direita e capa com título serifado branco e destaque azul em itálico. Mantenha o foco em quem fala, retire a respiração inicial e termine cada raciocínio sem cortar palavras ou respostas.
+
+Verifique as ferramentas deste computador e adapte os caminhos à pasta atual. Não dependa de arquivos ou conversas da máquina original. Se faltar alguma ferramenta, explique e prepare o ambiente conforme as permissões disponíveis. Não substitua silenciosamente a fonte ou a identidade.
+
+Salve cada corte em uma pasta dentro de entregas com vídeo1080x1920 a60fps, capa1080x1920, transcrição e SRT. Atualize o controle de trechos usados. Primeiro confirme que conseguiu ler a documentação e os assets; pergunte apenas quantos cortes quero e quais materiais estão faltando. O formato já está aprovado.

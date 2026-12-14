@@ -1,0 +1,29 @@
+INSTALACAO LOCAL — 09/11/2026
+
+Pacote dos oito formatos instalado na raiz deste projeto.
+Instrucoes do projeto: AGENTS.md, COMECE_AQUI.txt, FORMATOS_VIGENTES.txt
+e FORMULA_EDITORIAL_2026-11-09.txt.
+
+VALIDADO
+- Integridade SHA256 dos arquivos originais: OK.
+- Ambiente .venv com Python 3.12 e dependencias de requirements.txt.
+- pip check sem conflitos.
+- Microsoft Visual C++ x64 instalado para carregar CTranslate2.
+- Modelo Whisper incluido carregado localmente em CPU/int8.
+- FFmpeg 7.1 incluido com filtros ass/subtitles.
+- Seis fontes incluidas carregadas pelo Pillow.
+- Recursos de logos, referencias e biblioteca musical presentes no pacote.
+
+USO
+Coloque o episodio original em entrada e informe no chat quantidade e formato.
+As entregas devem ser salvas em entregas/NN_Tema.
+Transcricao manual no terminal:
+  .\transcrever.cmd "entrada\episodio.mp4" "entregas\transcricao.json"
+FFmpeg local:
+  .\Ferramentas\ffmpeg.exe
+
+LIMITES DESTA VERIFICACAO
+Validacao de instalacao e carregamento; nenhum episodio foi transcrito ou
+editado. Referencias audiovisuais nao foram assistidas nem ouvidas nesta etapa.
+O pacote inclui ffmpeg.exe, mas nao ffprobe.exe; metadados podem ser
+inspecionados pelo FFmpeg ou PyAV instalado.

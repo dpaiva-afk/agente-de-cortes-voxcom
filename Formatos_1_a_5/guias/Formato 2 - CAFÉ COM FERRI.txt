@@ -1,0 +1,60 @@
+FORMATO 2 - CAFÉ COM FERRI
+APROVADO pelo usuário em 26/10/2026. Padrão do Formato 2 - CAFÉ COM FERRI, incluindo vídeo, legendas com sombra e capa piloto de Nathalia Braga.
+
+REFERÊNCIA
+C:/Users/win/Downloads/SnapInsta.to_AQN25ZnA8YA4gkiZ8hcq4R_rCHY_OmE3W0bMet-WPRalwQsWxvmuhRzbwnPMAY449_ao1XVIAavqg6gFkK-kwP35qgBAVGj5cJE43Go.mp4
+Vídeo de aproximadamente51s,720×1280,30fps. Entregas novas preferencialmente1080×1920,30fps.
+
+LEGENDAS OBSERVADAS
+Fonte confirmada pelo usuário: Helvetica. Usar arquivo autêntico da família, com peso/variante comparados à referência. Não substituir silenciosamente por Impact, Arial ou outra família. Texto branco com sombra, sem contorno, conforme correção e piloto aprovados.
+Texto centralizado horizontalmente, centro vertical aproximadamente y640 em1280 (50% da altura).
+Altura visível das letras aproximadamente30px na referência720×1280; escalar proporcionalmente na entrega1080×1920.
+Sombra preta: opacidade 100%, indefinição 12%, distância 8 e ângulo -45°. Sem contorno na legenda de fala.
+Blocos curtos de aproximadamente3–5 palavras, uma linha na amostra. Minúsculas predominantes. Não capitalizar cada bloco; preservar nomes próprios.
+Preservar a fala e sincronizar os blocos. Não copiar erros de transcrição eventualmente presentes no exemplo.
+
+ASSINATURA
+@cafecomferri.cast centralizado imediatamente abaixo da legenda, aproximadamente y690 em1280 (54% da altura).
+Fonte sans serif larga em negrito, clara/cinza, com borda escura e aparência menos opaca que a legenda.
+Não substituir por logo circular no canto. A logo do microfone faz parte da filmagem.
+
+ENQUADRAMENTO E VISUAL
+Vertical9:16 preenchido pela gravação, pessoa protagonista. Referência alterna plano mais aberto e close, mantendo rosto e microfone visíveis.
+Acompanhar exatamente quem fala, inclusive ao recortar câmera central com vários participantes. Conferir movimentos labiais e áudio em cada troca; não presumir falante pela posição.
+Preservar cores naturais da pele e a luz azul/violeta do estúdio quando presente no material. Não impor o tratamento marrom/âmbar das capas do Formato1.
+Nas amostras inspecionadas não há molduras, barras decorativas ou logo sobreposta no canto.
+
+EDITORIAL E ENTREGA
+Gancho, contexto e conclusão completos; nunca interromper fala, palavra ou raciocínio. Duração deve servir ao conteúdo;51s é a duração do exemplo, não limite obrigatório.
+Cada corte em pasta própria com vídeo editado, capa, transcrição e SRT. ZIP conjunto.
+Solicitar quantidade de cortes e formato ao receber episódio novo, perguntando apenas dados ainda não fornecidos.
+Este arquivo enviado é uma referência de estilo, não um pedido para recortar esse mesmo vídeo.
+
+AINDA NÃO DEFINIDO PELA REFERÊNCIA
+Capa definida e aprovada na seção CAPA OFICIAL abaixo; usar referência e piloto do Formato 2.
+Trilha: seleção e mixagem ainda precisam ser definidas; não afirmar identificação musical sem análise auditiva. Voz deve ser prioritária se houver música.
+Formato visual aprovado pelo usuário.
+
+PILOTO SOLICITADO
+Usar o corte 1 de Nathalia Braga (Por que um pirulito?) apenas como demonstração do Formato 2. Preservar os arquivos aprovados do Formato 1. Não tratar este episódio como Café com Ferri real. Helvetica instalada e verificada, conforme seção seguinte.
+
+ATUALIZAÇÃO DO PILOTO
+Helvetica instalada pelo usuário e verificada no registro do Windows. Variantes disponíveis incluem Helvetica Bold e Helvetica Compressed. Piloto usa Helvetica Compressed para as legendas (ASS62 em1080×1920) e Helvetica Bold39 para @cafecomferri.cast. Piloto aprovado explicitamente pelo usuário em 26/10/2026.
+
+CORREÇÃO DO USUÁRIO — SOMBRA DA LEGENDA DE FALA
+Sem contorno. Sombra preta: opacidade100%, indefinição12%, distância8, ângulo-45°. Preservar estilo do @. O renderizador ASS não possui indefinição em porcentagem; piloto mapeia12% da altura nominal62 para blur7,44px e distância8 para deslocamento x5,657/y5,657 (direita e abaixo). A aparência do piloto foi aprovada; não apresentar a conversão como correspondência numérica exata entre editores. Piloto atualizado: piloto_formato_2_sombra.mp4. Esta instrução substitui a descrição anterior de contorno nas legendas de fala.
+
+CAPA OFICIAL — DEFINIÇÃO POSTERIOR (substitui capa indefinida)
+Referência: C:/Users/win/Downloads/SaveClip.App_863478490_17965340049230409_5723753806951891226_n.jpg
+1080x1920 obrigatório. Referência visual tem prioridade em conflitos. Pessoa em um lado, headline no oposto, sem cobrir rosto, com respiro. Tipografia alta, pesada e condensada em caixa alta igual à referência; texto branco com palavra ou expressão importante azul e sublinhado pincelado azul discreto. Sem contornos, efeitos excessivos, logos adicionadas ou molduras. Não confundir fonte da capa com Helvetica das legendas de fala.
+Preservar identidade, expressão, olhar, cabelo, roupa, mãos e proporções da fotografia original. Tratamento editorial leve, natural, sem HDR ou embelezamento artificial. Preservar cenário original; escurecer suavemente para leitura, sem substituir cenário ou inventar elementos. Visual premium minimalista cinematográfico de alto contraste.
+Antes de gerar, avaliar headline. Se longa ou fraca, apresentar três versões curtas de mesmo significado e usar a melhor. Se adequada, manter exatamente.
+Piloto de capa Nathalia: Por que um pirulito? Arquivo Piloto_Formato_2_Cafe_com_Ferri/capa_piloto_nathalia.png. Aprovado pelo usuário em 26/10/2026.
+
+
+
+ATUALIZAÇÃO VIGENTE — PREVALECE SOBRE DESCRIÇÕES HISTÓRICAS ACIMA
+Exportar1080x1920 a60fps. Legenda Helvetica Compressed62, branca, centro540,960. Sombra preta100%, sem contorno: camada em544,966, blur1.5 (deslocamento4,6px). Substitui blur7.44 e deslocamento5.657 anteriores. Assinatura Helvetica Bold39 em540,1032 preservada. Exemplo atual incluído em exemplos/formato_2. Usar música adequada com voz prioritária, referência voz-16LUFS e trilha-29LUFS antes de ducking; ajustar por escuta.
+
+REGRA GLOBAL DE ABERTURA — aprovada em 28/10/2026
+Em todos os formatos, remover a respiração que antecede a primeira fala do corte. Iniciar junto à primeira palavra, preservando seu início completo e a naturalidade da voz. Ajustar vídeo, áudio e tempos das legendas em conjunto e conferir a abertura antes da entrega. Não aplicar um deslocamento fixo: identificar o início real da fala em cada trecho. Esta regra vale para todos os próximos cortes.

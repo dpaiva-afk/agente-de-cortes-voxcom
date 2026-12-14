@@ -1,0 +1,42 @@
+FORMATO 7 — TELA DIVIDIDA
+Aprovado pelo usuário em 29/10/2026
+
+REFERÊNCIA OFICIAL
+outputs/Piloto_Formato_7_Tela_Dividida/piloto_formato_7.mp4
+Corte 10: O sucesso tem um time por trás — revisão 7
+
+COMPOSIÇÃO
+Vídeo vertical 1080 × 1920, 60 fps
+Metade superior: foto, 1080 × 960
+Metade inferior: vídeo do falante, 1080 × 960
+Divisão exata em y=960, sem bordas, margens, faixas ou preenchimento desfocado
+Foto preenchendo toda a metade superior com escala proporcional e recorte; nunca esticar ou deformar
+Escolher foto que permita manter todas as pessoas relevantes visíveis no recorte
+Não reutilizar obrigatoriamente a foto dos fundadores: escolher imagem pertinente ao tema
+Vídeo inferior enquadrado por câmera e falante; mostrar quem realmente fala
+
+LEGENDAS
+Mesma tipografia e sombra aprovadas no Formato 2 — Café com Ferri
+A referência ASS acompanha este pacote e é a fonte técnica para estilo, tamanho e sombra
+Legenda centralizada horizontalmente em x=540 e verticalmente na divisão em y=960
+Sombra acompanha o texto (referência x=544 y=966)
+@cafecomferri.cast centralizado abaixo em x=540 y=1032
+Não cobrir olhos, boca ou rosto: neste formato os rostos do vídeo inferior ficam abaixo da faixa central, com folga
+A regra geral de manter rosto acima da legenda é substituída aqui pela exigência de não haver sobreposição na composição dividida aprovada
+Texto fiel à fala, sem vírgulas ou pontos finais; apenas ? quando houver pergunta
+Maiúsculas somente quando necessárias, como nomes próprios
+
+CAPA E ENTREGA
+Capa com a identidade do Formato 2, conforme capa_reels.png de referência: foto natural, tipografia condensada, branco e destaque azul
+Não aplicar a tela dividida automaticamente à capa
+Usar um frame diferente para cada capa
+Pasta de cada corte: corte_editado.mp4, capa_reels.png, transcricao.txt e legendas.srt
+
+EDIÇÃO E ÁUDIO
+Sem respiração ou resto de fala no início
+Gancho claro e final com palavra, fala e linha de raciocínio completas
+Preservar perguntas necessárias ao contexto
+Trilha adequada ao conteúdo e abaixo das vozes
+Sem conteúdo político
+Conferir enquadramento nas trocas de câmera e nos movimentos
+Não pedir nova aprovação do formato; ele já está aprovado

@@ -1,0 +1,25 @@
+AGENTE FORMATO 6 — LONGEVIDADE • versão1.0 • aprovado28/10/2026
+
+PARA A COLABORADORA
+1. Extraia o ZIP inteiro. Se recebeu a pasta já extraída, mantenha sua estrutura.
+2. Abra esta pasta como projeto/pasta de trabalho no Codex. Se apenas arrastar/anexar a pasta à conversa, peça explicitamente a leitura do AGENTS.md usando o prompt abaixo. Anexar um ZIP sozinho não instala nem configura o ambiente.
+3. Copie o texto de 01_PROMPT_PARA_INICIAR.txt e envie no Codex.
+4. Envie o vídeo bruto e a quantidade de cortes desejada. Pode colocar o vídeo em entrada. Envie músicas autorizadas ou coloque-as em musicas.
+5. O Codex deve conferir ferramentas disponíveis, ler os guias e usar o piloto aprovado como referência. Instalações podem depender do acesso e permissões da sua máquina.
+
+O QUE ESTÁ INCLUÍDO
+Guia completo, instruções do agente, prompt inicial, logo PNG transparente original, fonte Montserrat Bold, piloto aprovado, capa aprovada, referências originais, transcrição/SRT/ASS do exemplo, checklist, modelo de controle e utilitário de conversão SRT→ASS.
+
+O QUE VOCÊ ENVIA A CADA TRABALHO
+Vídeo bruto, quantidade, eventuais trechos/temas exatos e músicas autorizadas. Brutos dos episódios não estão no pacote. Músicas não estão incluídas; a trilha do piloto é somente parte da referência. Histórico de publicações da sua equipe também deve ser fornecido quando for necessário evitar repetição.
+
+REQUISITOS
+Codex com acesso à pasta e ferramentas locais. Para renderizar: FFmpeg com libass, libx264 e AAC. Python3 para o utilitário opcional. Para transcrição: ferramenta de fala disponível, com revisão humana/por escuta; não há modelo de transcrição embutido. Para capa: ferramenta de edição/geração de imagens disponível, usando a foto real e as referências. Fonte pode ser usada via fontsdir sem instalação global; para editor gráfico, instalar a TTF incluída.
+Este pacote é um projeto de trabalho portátil, não um aplicativo autônomo. Não inclui Python, FFmpeg ou credenciais; Codex deve localizar/configurar as ferramentas na máquina de destino. Sem chave de API embutida.
+
+PRIMEIRO TRABALHO
+Conferir um trecho curto renderizado antes da exportação completa para detectar fonte substituída ou caminhos incorretos. Isso é verificação de instalação, não nova aprovação de identidade.
+
+NAVEGAÇÃO
+Abra Ver_referencias.html para comparar vídeo e capa. Consulte guias para orientações. Não modificar arquivos aprovados em referencias: criar entregas separadas.
+Referência de instruções de projeto no Codex: https://developers.openai.com/cookbook/examples/codex/iterating-development-workflows-with-codex

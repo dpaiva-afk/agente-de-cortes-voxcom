@@ -1,0 +1,22 @@
+FORMATO 3 - MINIMAL
+APROVADO explicitamente pelo usuário em 26/10/2026. Usar o piloto como referência aprovada para os próximos cortes no Formato 3.
+
+BASE
+Igual ao Formato 2 - CAFÉ COM FERRI, inclusive capa, Helvetica, assinatura @cafecomferri.cast, enquadramentos, transcrição e mixagem.
+Aplicar a revisão mais recente: 1080x1920, 60 fps; legenda branca sem contorno com sombra preta curta para baixo e direita (camada preta deslocada x4/y6, blur1.5, opacidade100%).
+
+ÚNICA ADIÇÃO VISUAL NO VÍDEO
+Logo oficial MINIMAL CLUB enviada pelo usuário, branca e transparente, centralizada na parte inferior conforme screenshot de referência.
+Arquivo preservado: Piloto_Formato_3_Minimal/logo_original.png.
+PNG original 1080x427; conteúdo alpha delimitado em x231,y178,largura616,altura69. Remover apenas margens transparentes no filtro de composição.
+Em vídeo1080x1920: logo494x55 em x293,y1570. Centro x540; centro vertical1597.5 (83.2% da altura). Largura45.7% do vídeo. Escalar proporcionalmente para outras resoluções.
+Preservar PNG, letras e marca registrada. Não redesenhar, não adicionar fundo nem contorno. Logo presente durante todo o corte.
+Capa segue exatamente o Formato2, sem adicionar a logo Minimal na capa.
+
+PILOTO
+Piloto_Formato_3_Minimal/piloto_minimal.mp4
+Usa o último corte do Richard, Quem vai criar o boi?, somente como demonstração do novo formato.
+Vídeo, capa, transcrição e SRT na pasta do piloto. Áudio original do corte preservado sem recodificação.
+
+REGRA GLOBAL DE ABERTURA — aprovada em 28/10/2026
+Em todos os formatos, remover a respiração que antecede a primeira fala do corte. Iniciar junto à primeira palavra, preservando seu início completo e a naturalidade da voz. Ajustar vídeo, áudio e tempos das legendas em conjunto e conferir a abertura antes da entrega. Não aplicar um deslocamento fixo: identificar o início real da fala em cada trecho. Esta regra vale para todos os próximos cortes.

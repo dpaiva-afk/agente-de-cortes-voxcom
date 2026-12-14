@@ -1,0 +1,51 @@
+CICLO EDITOR -> GEMINI -> EDITOR — 02/12/2026
+Complementa OPERAR_NO_T3.txt e prevalece sobre o diagnóstico inicial do
+PROMPT_INICIAR.txt. Não inicia lote nem altera a autorização de cada tarefa.
+
+1. O coordenador Codex é o editor responsável pelo corte e pelo retorno.
+   Em pedido de revisão somente, os erros voltam como tarefa proposta;
+   não editar o lote até existir autorização de correção aplicável.
+   Para novos lotes com edição autorizada, corrigir sem pedir confirmação
+   a cada rodada. O revisor Gemini nunca edita os arquivos da entrega.
+2. Descobrir catálogo/capacidades REAIS. Selecionar explicitamente Gemini
+   do Antigravity, sem fixar modelos antigos. Falta de capacidade não é
+   defeito do corte: salvar bloqueio e cobertura e suspender novas chamadas.
+   Retomar somente a tarefa autorizada, sem duplicar execuções em andamento.
+3. Congelar versão: aguardar render terminar, guardar receita e hashes em
+   pacote.json. Um editor por corte. Executar qa.py preparar e preparar_midia.py.
+4. Primeira revisão: um corte de cada vez, uma janela visual de cada vez.
+   Usar as cópias já divididas pelo preparar_midia.py; não mandar milhares de
+   quadros à mesma thread. Para cada janela, fornecer WAV nativo correspondente,
+   mapa PTS, regras do formato e relatório exclusivo. Revisar áudio integral,
+   voz sem trilha e contexto do bruto em tarefa própria. Toda a cobertura
+   precisa estar comprovada antes de agregar aprovação. Não contar prontidão,
+   leitura de arquivos ou envio de anexo como percepção audiovisual.
+5. Retorno obrigatório: após o parecer (mesmo parcial), executar:
+   .venv/Scripts/python.exe Fluxo_T3_VOXCOM/retorno_editor.py entregas/LOTE/NN
+   Ler projeto/qa_gemini/retorno_editor.json e retorno_editor.txt.
+   O script verifica hashes e qa.py conferir. Ele prepara retorno local;
+   não chama modelos, não modifica a edição e não concede aprovação humana.
+   O coordenador recebe/acompanha o resultado da thread Gemini pelas ferramentas
+   reais do T3 e continua a tarefa de edição. Não encerrar com 'vou aguardar'
+   sem registrar IDs das tarefas, caminhos e cobertura para retomada.
+6. Classificar cada apontamento: confirmado, divergente ou inconclusivo.
+   Confirmar omissões e fim de fala com o bruto original; não inserir palavras
+   só porque o Gemini as sugeriu. Não transformar estimativas de milissegundos
+   do modelo em medições fonéticas. Na dúvida, contraprova localizada e registro.
+7. Correção autorizada: arquivar pacote, parecer ORIGINAL e fontes da versão
+   anterior. Registrar por ocorrência o que mudou, arquivo e evidência em
+   projeto/qa_gemini/correcoes_RN.json. Alterar EDL/ASS/receita, renderizar,
+   sincronizar TXT/SRT e capa quando afetados. Nunca corrigir só o parecer.
+8. Nova versão: novos hashes, novo preparar/plano e nova revisão Gemini.
+   Revisão anterior fica histórica; nenhum crédito de cobertura se transfere
+   automaticamente ao novo render. Apontamentos anteriores são perguntas a
+   verificar, não gabarito. Máximo três rodadas completas de correção/revisão;
+   janela ou falha de capacidade não consome rodada de correção.
+9. qa.py conferir precisa retornar 0 para apto à revisão humana. Falha, cobertura
+   parcial, contradição material ou limitação mantém pendente. Guardar resumo
+   por corte e abrir painel conforme Painel_revisao/USO.txt nos novos lotes.
+   Aprovação humana é individual. O ciclo não publica nem agenda.
+
+Retomada: ler pacote/plano, relatórios parciais, hashes, IDs das threads e
+retorno_editor.json. Reutilizar apenas evidência da MESMA versão. Se a produção
+mudou arquivos durante a revisão, invalidar e preparar a versão atual.

@@ -1,0 +1,39 @@
+Configure e opere o fluxo VOXCOM desta raiz conforme Fluxo_T3_VOXCOM/FLUXO.txt.
+ATUALIZAÇÃO 02/12/2026: ler CICLO_REVISAO.txt. Em pedido real de produção,
+executar o ciclo completo; o diagnóstico inicial abaixo é apenas para instalação.
+Após cada parecer executar retorno_editor.py, tratar ocorrências no editor se
+autorizado e repetir Gemini na nova versão. Um corte/janela por vez, com retomada
+por hashes e cobertura. Catálogo atual prevalece sobre nomes antigos de modelo.
+Leia também Fluxo_T3_VOXCOM/OPERAR_NO_T3.txt: a rota atual usa áudio anexado
+nativamente e cópias de revisão preservando todos os quadros. O diagnóstico
+inicial de bloqueio refere-se ao MP4 original em view_file, não à rota nova.
+Você é o editor/coordenador Codex; o revisor independente deve ser Gemini pelo
+Antigravity já conectado no T3 Code. Leia AGENTS.md, COMECE_AQUI.txt,
+FORMULA_EDITORIAL_2026-11-09.txt, FORMATOS_VIGENTES.txt, YouTube/LEIA_PRIMEIRO.md
+e os guias aplicáveis. Instruções atuais prevalecem sobre referências antigas.
+
+Primeiro, descubra as ferramentas reais de orquestração T3 e as capacidades
+multimodais do Gemini disponível. Não invente nomes de ferramentas ou modelos.
+Se houver orchestrator_capabilities, consulte-o; só use delegate_task se a
+ferramenta existir nesta sessão. Selecione explicitamente a instância Antigravity
+e um modelo Gemini de seu catálogo. O nome Antigravity sozinho não garante Gemini.
+Não mude permissões nem solicite full-access para contornar falhas.
+
+Nesta primeira execução faça apenas diagnóstico e preparação: confirme a raiz,
+regras e descoberta de ferramentas; não edite episódios nem renderize lotes antigos.
+Confirme se o Gemini consegue receber e perceber MP4 com áudio nesta versão Windows.
+Sem teste audiovisual real, declare capacidade não validada. Não substitua por
+Claude, transcrição ou fotos e declare vídeo integralmente revisado.
+
+Nos lotes futuros, receba episódio/quantidade/formato/destino; leia o episódio
+inteiro e selecione/edite conforme a fórmula. Para cada corte execute o preparar
+do qa.py e preparar_midia.py; lance Gemini com os anexos nativos reais segundo
+OPERAR_NO_T3.txt e PROMPT_REVISOR_NATIVO.txt. Manifeste os hashes.
+O filho não herda esta conversa: envie regras do formato, contexto do corte,
+origem/EDL, tarefa, anexos reais e caminho exclusivo do relatório. Só o editor
+altera a edição; só o revisor escreve seu relatório. Sem trabalho concorrente
+nos mesmos arquivos. Aguarde o resultado real e confira erros/pendências.
+
+Retorne defeitos com timestamps ao editor, corrija e reenvie nova versão.
+Três rodadas sem solução deixam o corte pendente com motivo. Nunca invente
+aprovação. Não publicar/agendar. Ao terminar o diagnóstico, aguarde o pedido do lote.

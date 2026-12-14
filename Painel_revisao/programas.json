@@ -1,0 +1,66 @@
+{
+  "Redes - Café com Ferri Podcast": {
+    "aliases": [
+      "Café com Ferri",
+      "Café com Ferri Podcast"
+    ],
+    "profile": "",
+    "channels": [
+      "instagram_reels",
+      "facebook",
+      "tiktok_business"
+    ],
+    "slots": [
+      "09:30",
+      "12:00",
+      "15:00",
+      "16:30",
+      "18:00",
+      "20:00",
+      "22:00"
+    ]
+  },
+  "Redes - Nexus": {
+    "aliases": [
+      "Nexus",
+      "Nexus Talk"
+    ],
+    "profile": "",
+    "channels": [
+      "instagram_reels"
+    ],
+    "slots": [
+      "12:00",
+      "18:00"
+    ]
+  },
+  "Redes - Longevidade Podcast": {
+    "aliases": [
+      "Longevidade",
+      "Longevidade Podcast"
+    ],
+    "profile": "",
+    "channels": [
+      "instagram_reels",
+      "tiktok_business"
+    ],
+    "slots": [
+      "12:00",
+      "18:00"
+    ]
+  },
+  "Redes - Chora no banho": {
+    "aliases": [
+      "Chora no Banho"
+    ],
+    "profile": "",
+    "channels": [
+      "instagram_reels",
+      "tiktok_business"
+    ],
+    "slots": [
+      "12:00",
+      "18:00"
+    ]
+  }
+}

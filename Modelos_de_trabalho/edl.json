@@ -1,0 +1,37 @@
+{
+  "formato": null,
+  "fonte": "",
+  "segmentos": [
+    {
+      "entrada_segundos": null,
+      "saida_segundos": null,
+      "falante": "",
+      "camera": "",
+      "crop": null
+    }
+  ],
+  "musica": {
+    "arquivo": "",
+    "inicio_segundos": 0,
+    "ganho_db": null
+  },
+  "arquivos_projeto": {
+    "voz_sem_trilha": "projeto/voz.wav",
+    "legendas_finais": "projeto/legendas.ass"
+  },
+  "youtube": {
+    "solicitado": false,
+    "estado": "nao_solicitado",
+    "musica": {
+      "catalogo": "Musicas_YouTube/catalogo.csv",
+      "arquivo": "",
+      "inicio_segundos": 0,
+      "ganho_db": null,
+      "licenca": "",
+      "exige_atribuicao": null,
+      "texto_atribuicao": ""
+    },
+    "saida_canonica": "corte_youtube.mp4"
+  },
+  "observacao": "Preencher após conferir o bruto; nenhum tempo de exemplo é válido"
+}

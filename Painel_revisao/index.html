@@ -1,0 +1,76 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Revisão de cortes</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#101214;color:#f4f2ef;font:16px Inter,"Segoe UI",sans-serif}main{max-width:1500px;margin:auto;padding:28px}header{border-bottom:1px solid #444;margin-bottom:22px}h1{font-size:clamp(26px,4vw,44px);letter-spacing:-.055em;margin:0 0 16px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:18px;align-items:start}article{background:#1b1e21;border:1px solid #363a3e;border-radius:12px;overflow:hidden}section{padding:14px}h2{font-size:19px;line-height:1.25;margin:6px 0}video{width:100%;aspect-ratio:9/16;max-height:56vh;background:black;display:block}small,p{color:#c8ccd0}p{font-size:13px;line-height:1.5;margin:6px 0}.status{color:#abe6c5;font-weight:650}summary{padding:10px 0;cursor:pointer;font-weight:600}details{border-top:1px solid #383c40}textarea{width:100%;resize:vertical;min-height:90px;background:#111416;color:white;border:1px solid #61676b;border-radius:6px;padding:9px;font:inherit}button{font:inherit;font-size:14px;font-weight:650;border-radius:6px;border:1px solid #646b70;padding:8px 11px;background:#272c30;color:white;cursor:pointer;margin:7px 0}button.primary{background:#b8f3cf;color:#163423;border:0;width:100%}button:disabled{opacity:.5;cursor:default}a{color:#b2ddff}output{display:block;color:#ffce9f;font-size:13px}
+label.field{display:grid;gap:4px;margin:6px 0}select,input[type=date],input[type=time]{background:#111416;color:#fff;color-scheme:dark;border:1px solid #61676b;border-radius:6px;padding:7px;font:inherit}[hidden]{display:none!important}.networks{display:flex;flex-wrap:wrap;gap:10px;border:0;margin:6px 0;padding:0}.networks legend{margin-bottom:7px}.arrobas{background:#111416;color:white;border:1px solid #61676b;border-radius:6px;padding:8px;font:inherit} .days,.times{display:flex;flex-wrap:wrap;gap:4px}.days button,.times button{margin:2px 0}.automatic button[aria-pressed=true]{background:#b8f3cf;color:#163423}</style><main><header><h1>Revisão de cortes</h1></header><p id="connection"></p><div id="grid"></div></main>
+<template id="card"><article><section><small class="status"></small><h2></h2></section><video controls preload="none"></video><section><p class="plan"></p><p class="links"></p><details><summary>Legenda do post</summary><textarea class="caption" aria-label="Legenda do post"></textarea><button class="save">Salvar legenda</button></details><details class="adjust"><summary>Pedir ajuste</summary><p>Ajuste geral do corte</p><label><input class="usePoint" type="checkbox"> Incluir ponto do vídeo <span class="point"></span></label><textarea class="instruction" aria-label="Ajuste solicitado" placeholder="O que você quer mudar neste corte?"></textarea><button class="send">Enviar pedido</button></details><details><summary>Redes e colaboradores</summary><fieldset class="networks"><legend>Publicar em</legend><label><input type="checkbox" value="facebook"> Facebook</label><label><input type="checkbox" value="instagram_reels"> Reels</label><label><input type="checkbox" value="tiktok_business"> TikTok</label></fieldset><label class="field handles">Colaboradores do Reels<input class="arrobas" type="text" placeholder="@convidado, @host" aria-label="Colaboradores do Reels"></label><p class="changeinfo"></p></details><details><summary>Horário de publicação</summary><label class="field">Programação<select class="mode"><option value="existing">Manter horário combinado</option><option value="regular">Grade habitual</option><option value="extra">Horário extra</option></select></label><div class="automatic" hidden><p>Vagas em Brasília · um corte deste convidado por dia</p><div class="days" aria-label="Dias disponíveis"></div><div class="times" aria-label="Horários livres"></div><p class="availability"></p></div><div class="when" hidden><label class="field">Dia (Brasília)<input class="day" type="date"></label><label class="field">Horário<select class="slot"></select><input class="extra" type="time" aria-label="Horário extra"></label></div></details><button class="primary"></button><p class="note"></p><output></output></section></article></template>
+<script>
+const cards=new Map(), names={instagram_reels:"Reels",facebook:"Facebook",tiktok_business:"TikTok"};
+async function refresh(){
+ try{const res=await fetch('/cards',{cache:'no-store'});if(!res.ok)throw Error();for(const c of await res.json())draw(c);connection.textContent=''}
+ catch{connection.textContent='Conexão com o painel interrompida. Tentando novamente…'}
+}
+function draw(c){
+ let el=cards.get(c.id),fresh=!el;
+ if(fresh){el=card.content.firstElementChild.cloneNode(true);cards.set(c.id,el);grid.append(el)}
+ const q=s=>el.querySelector(s),v=q('video'),cap=q('.caption'),request=q('.instruction');
+ if(!fresh&&el.info.version>c.version)return;
+ if(fresh||el.info.mediaVersion!==c.mediaVersion)v.src='/media/'+c.id+'/video?v='+c.mediaVersion;
+ if(fresh||el.info.version!==c.version||el.info.mediaVersion!==c.mediaVersion)v.poster='/media/'+c.id+'/capa?v='+c.version;
+ if(fresh||(!el.dirty&&document.activeElement!==cap))cap.value=c.caption;
+ el.info=c;q('h2').textContent=c.id.padStart(2,'0')+' · '+c.title;q('.status').textContent=c.status;q('.note').textContent=c.note;
+ const cfg=c.plan, busy=['Na fila','Agendando','Editando'].includes(c.status);
+ q('.plan').textContent=cfg.date?[cfg.profileName,new Date(cfg.date).toLocaleString('pt-BR',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit',timeZone:'America/Sao_Paulo'}),(cfg.channels||[]).map(n=>names[n]||n).join(' + '),(cfg.collabs||[]).map(n=>'@'+n).join(' ')].filter(Boolean).join(' · '):'Programação a definir';
+ const links=q('.links');links.replaceChildren();for(const p of (c.links.length?c.links.map(url=>({url})):cfg.posts||[])){if(!/^https:\/\/publish\.mlabs\.io\/schedule\/\d+\/edit$/.test(p.url))continue;const a=document.createElement('a');a.href=p.url;a.textContent=names[p.channel]||'mLabs';a.target='_blank';a.rel='noopener';links.append(a,' ')}
+ const approve=q('.primary');approve.textContent=cfg.posts?.length?'Aprovar e atualizar agendamento':'Aprovar e agendar';
+ const boxes=[...el.querySelectorAll('.networks input')],input=q('.arrobas');
+ const selected=()=>boxes.filter(b=>b.checked).map(b=>b.value);
+ const handles=()=>selected().includes('instagram_reels')?[...new Set(input.value.trim().split(/[\s,;]+/).filter(Boolean).map(h=>h.replace(/^@/,'').toLowerCase()))]:[];
+ const fingerprint=JSON.stringify([cfg.channels,cfg.collabs]);
+ if(fresh||el.savedTargets!==fingerprint){boxes.forEach(b=>b.checked=(cfg.channels||[]).includes(b.value));input.value=(cfg.collabs||[]).map(h=>'@'+h.replace(/^@/,'')).join(', ');el.savedTargets=fingerprint}
+ const mode=q('.mode'),day=q('.day'),slot=q('.slot'),extra=q('.extra'),point=q('.usePoint');
+ if(fresh){
+  for(const time of cfg.slots||[])slot.add(new Option(time,time));
+  mode.options[1].disabled=!slot.length;mode.options[0].disabled=!cfg.date;
+  if(!cfg.date)mode.value=slot.length?'regular':'extra';
+  const local=new Date((cfg.date?Date.parse(cfg.date):Date.now())-3*3600000).toISOString();
+  day.value=local.slice(0,10);if((cfg.slots||[]).includes(local.slice(11,16)))slot.value=local.slice(11,16);
+  extra.value=local.slice(11,16);
+ }
+ const localTime=()=>day.value+'T'+(mode.value==='regular'?slot.value:extra.value);
+ const disabled=()=>{
+  const custom=mode.value==='extra', date=custom?Date.parse(localTime()+'-03:00'):Date.parse(cfg.date);
+  q('.automatic').hidden=mode.value!=='regular';q('.when').hidden=!custom;slot.hidden=mode.value!=='regular';extra.hidden=mode.value!=='extra';
+  const channels=selected(), available=Object.entries(cfg.calendar||{}).filter(([stamp,taken])=>Date.parse(stamp+'-03:00')>Date.now()&&!taken.some(x=>channels.includes(x))).map(([stamp])=>stamp);
+  const days=[...new Set(available.map(t=>t.slice(0,10)))];
+  const anchor=cfg.suggestFrom||'';
+  if(el.anchor!==anchor){el.manualChoice=false;el.anchor=anchor}
+  if(!el.manualChoice||!available.includes(el.choice)){
+   el.manualChoice=false;el.choice=available.find(t=>t.slice(0,10)>=anchor)||'';
+  }
+  const chosenDay=el.choice.slice(0,10);
+  function buttons(container,values,active,label,choose){
+   container.replaceChildren();for(const value of values){const b=document.createElement('button');b.type='button';b.textContent=label(value);b.setAttribute('aria-pressed',String(active===value));b.onclick=()=>{el.manualChoice=true;choose(value);disabled()};container.append(b)}
+  }
+  buttons(q('.days'),days,chosenDay,d=>new Date(d+'T12:00:00-03:00').toLocaleDateString('pt-BR',{weekday:'short',day:'2-digit',month:'2-digit',timeZone:'America/Sao_Paulo'}),d=>el.choice=available.find(v=>v.startsWith(d)));
+  buttons(q('.times'),available.filter(t=>t.startsWith(chosenDay)),el.choice,t=>t.slice(-5),t=>el.choice=t);
+  q('.availability').textContent=el.choice?'':available.length?'Sem vaga posterior na janela consultada. Você pode escolher outro dia.':'Aguardando vagas confirmadas no mLabs.';
+  const collaborators=handles(), changed=JSON.stringify([...channels].sort())!==JSON.stringify([...(cfg.channels||[])].sort())||JSON.stringify([...collaborators].sort())!==JSON.stringify([...(cfg.collabs||[])].sort());
+  q('.handles').hidden=!channels.includes('instagram_reels');
+  const removed=(cfg.posts||[]).filter(p=>!channels.includes(p.channel)).map(p=>names[p.channel]);
+  q('.changeinfo').textContent=removed.length?'Ao aprovar, retirar este corte da agenda de '+removed.join(' e ')+'.':'';
+  approve.disabled=(mode.value==='regular'&&!el.choice)||!channels.length||collaborators.length>3||collaborators.some(h=>!/^[a-z0-9._]{1,30}$/.test(h))||busy||el.pending||cfg.status==='Publicado'||c.status==='Publicado'||(mode.value!=='regular'&&(!Number.isFinite(date)||date<=Date.now()))||!cap.value.trim()||(c.status==='Agendado'&&!changed&&!el.dirty&&date===Date.parse(cfg.date));
+  const verb=cfg.posts?.length?'Aprovar e atualizar':'Aprovar e agendar';
+  approve.textContent=mode.value==='regular'?verb+(el.choice?' · '+el.choice.slice(8,10)+'/'+el.choice.slice(5,7)+' às '+el.choice.slice(-5):' · aguardando vagas'):custom&&Number.isFinite(date)?verb+' · '+day.value.split('-').reverse().slice(0,2).join('/')+' às '+localTime().slice(-5):verb+' agendamento'.repeat(Boolean(cfg.posts?.length));
+  q('.save').disabled=busy||el.pending||!el.dirty;q('.send').disabled=busy||el.pending;
+ };disabled();for(const field of [mode,day,slot,extra,input,...boxes])field.oninput=disabled;
+ cap.oninput=()=>{el.dirty=cap.value!==el.info.caption;disabled()};
+ point.onchange=()=>{el.second=point.checked?v.currentTime:null;q('.point').textContent=point.checked?'· '+Math.floor(el.second/60)+':'+String(Math.floor(el.second%60)).padStart(2,'0'):''};
+ async function act(action){
+  if(el.pending)return;el.pending=true;disabled();q('output').textContent='';
+  try{const r=await fetch('/cards/'+c.id,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({action,version:el.info.version,caption:cap.value,instruction:request.value,second:point.checked?el.second:null,mode:mode.value,local:mode.value==='extra'?localTime():mode.value==='regular'?el.choice:null,channels:selected(),collabs:handles()})});const b=await r.json();if(!r.ok)throw Error(b.error);el.dirty=false;if(action==='edit'){request.value='';point.checked=false;point.onchange();q('.adjust').open=false}q('output').textContent=action==='caption'?'Legenda salva.':'Pedido recebido.'}
+  catch(e){q('output').textContent=e.message}finally{el.pending=false;await refresh()}
+ }
+ q('.save').onclick=()=>act('caption');q('.send').onclick=()=>act('edit');approve.onclick=()=>act('schedule');
+}
+refresh();setInterval(refresh,3000);
+</script></html>

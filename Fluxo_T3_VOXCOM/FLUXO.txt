@@ -1,0 +1,78 @@
+FLUXO VOXCOM — EDIÇÃO + REVISÃO GEMINI — 13/11/2026
+
+ATUALIZAÇÃO 02/12/2026: CICLO_REVISAO.txt define retorno ao editor,
+controle de versões, retomada e separação entre revisão e edição autorizada.
+Após cada parecer executar retorno_editor.py. Modelo descoberto no catálogo
+atual Antigravity; um corte/janela por vez para evitar revisões gigantes.
+
+ATUALIZAÇÃO OPERACIONAL (prevalece sobre o diagnóstico inicial abaixo)
+Seguir OPERAR_NO_T3.txt e PROMPT_REVISOR_NATIVO.txt. A rota de revisão usa
+WAVs anexados NATIVAMENTE pelo T3 e cópias técnicas em câmera lenta nas quais
+cada quadro original dura um segundo, com mapa PTS para a linha do tempo real.
+preparar_midia.py verifica que nenhum quadro foi perdido/duplicado. O MP4 final
+não é alterado. A ponte voxcom-media oferece inspeção local de quadros consecutivos
+para detalhe. Áudio como MCP AudioContent ou caminho textual não é aceito como
+substituto do anexo nativo. O diagnóstico inicial permanece como histórico.
+
+Uso: abrir esta raiz como projeto no T3 Code, usar Codex como editor e enviar
+PROMPT_INICIAR.txt. O pedido de cada lote informa episódio, quantidade, formato
+e destino. Este fluxo não escolhe um episódio nem refaz entregas existentes.
+
+1. O editor lê os guias obrigatórios da raiz e do formato, analisa o episódio
+inteiro, compara candidatos e edita conforme a fórmula editorial vigente.
+2. Guarda MP4, capa, TXT, SRT, EDL, voz sem música e ASS final, incluindo
+origem de cada segmento e faixa real. Trilha com ganho fixo durante a fala,
+sem ducking; apenas fades suaves na entrada e no encerramento.
+3. Executa: python Fluxo_T3_VOXCOM/qa.py preparar entregas/LOTE/NN_Tema
+Isso registra os hashes dos arquivos, cria tarefa de revisão e deixa pendente.
+Não envia vídeos à nuvem nem chama modelos por si só.
+4. Executa preparar_midia.py para o corte e lê o plano de mídia gerado.
+Descobre as capacidades REAIS de orquestração do T3. Delega revisão a um
+modelo Gemini autenticado pelo Antigravity; nunca escolher Claude por engano.
+Usa PROMPT_REVISOR_NATIVO.txt, OPERAR_NO_T3.txt e o pacote específico do corte.
+5. Gemini verifica fala e legendas na versão renderizada, compara com o bruto
+e entrega projeto/qa_gemini/relatorio.json conforme CONTRATO_RELATORIO.json.
+O relatório deve registrar o que realmente ouviu e viu e seus limites.
+6. O editor corrige EDL/ASS/fontes de edição, renderiza novamente e sincroniza
+TXT/SRT/capa/projeto. Não resolve fala amputada escondendo-a na legenda.
+Nova renderização exige novo preparar e revisão independente dos novos hashes.
+7. Executa: python Fluxo_T3_VOXCOM/qa.py conferir entregas/LOTE/NN_Tema
+Saída 0 significa que o relatório declara cobertura completa, sem pendências,
+para os hashes atuais. É conferência de consistência, não prova de percepção.
+8. Máximo de três rodadas automáticas por corte; se persistir problema,
+quota, ausência de ferramenta ou dúvida de escuta, deixar pendente para revisão.
+Entrega para revisão humana; não publicar nem agendar.
+
+REVISÃO MULTIMODAL É OBRIGATÓRIA
+Diagnóstico local de 13/11/2026: delegação Codex -> antigravity ->
+gemini-3.8-flash funcionou. O revisor relatou que view_file no piloto Formato 7
+(53.203.889 bytes) retornou quadros a 1 fps e texto transcrito, sem escuta
+contínua. O piloto Nexus (197.174.899 bytes) excedeu o limite de 100 MB.
+Portanto a rota ANTIGA de view_file direto no MP4 original foi apenas PARCIAL;
+não habilitar aprovação integral de fala/animação com base nesse diagnóstico.
+Ver DIAGNOSTICO_T3.txt para o registro do coordenador. Estas observações não
+provam comportamento de outras versões, anexos ou ferramentas do Gemini.
+No Windows não presumir que anexar MP4 ao Antigravity envia vídeo nativo.
+A documentação atual do T3 só garante MP4 nativo em macOS/Linux e em condições
+específicas. Descobrir e testar a capacidade da sessão instalada. Um caminho
+local, ffmpeg/ASR ou sequência de fotos não prova que Gemini viu o vídeo.
+ASR e quadros ESPARSOS continuam insuficientes. A rota nova combina áudio nativo
+real e TODOS os quadros, inspecionados em ordem com mapa PTS e teste de percepção.
+Se faltar qualquer modalidade/cobertura, registrar parcial e bloquear aprovação.
+Não instalar APIs pagas, copiar credenciais ou trocar de conta.
+
+CRITÉRIOS DE REVISÃO
+Fala: primeira palavra inteira, última sílaba preservada, conclusão e contexto,
+todas as emendas, pausas naturais, negações e ressalvas, pergunta/resposta,
+falante correto e nenhum fragmento da próxima fala. Ouvir também o bruto antes
+e depois de cada segmento; produzir janelas de contexto quando necessário.
+Legenda: fidelidade ao áudio, nomes/marcas/números, sincronismo, eventos curtos,
+palavras hifenizadas e nomes compostos juntos, sem palavra inventada/omitida,
+sem piscadas/sobreposição/sumiço/truncamento na animação, rosto livre, identidade
+aprovada. Longevidade: uma linha por evento, ASS75, sem reduzir fonte.
+Nexus: capa no primeiro quadro, retomada no segundo sem alterar áudio/duração.
+Revisar integralmente e também desacelerar transições de legendas se necessário.
+
+REFERÊNCIAS TÉCNICAS consultadas em 13/11/2026 (capacidades podem mudar):
+https://github.com/pingdotgg/t3code/blob/main/docs/user/providers-antigravity.md
+https://github.com/pingdotgg/t3code/blob/main/docs/orchestration-v2/orchestrator-mcp-server.md

@@ -1,0 +1,28 @@
+FORMATO 6 — LONGEVIDADE
+Aprovado pelo usuário em 28/10/2026, após aumento da legenda de12 para15.
+
+REFERÊNCIA OFICIAL
+referencias/piloto_formato_6.mp4
+Capa aprovada: referencias/capa_reels.png
+Logo: assets/logo_longevidade_branca.png
+Implementação: referencias/legendas_aprovadas.ass e assets/fontes/Montserrat-Bold.ttf. Não há dependência de scripts da máquina original.
+
+VÍDEO E LEGENDAS
+Vertical1080x1920,60fps,MP4 H.264 CRF17, AAC256kbps48kHz.
+Montserrat Bold branca, tamanho15 aprovado visualmente. Implementação ASS75 em PlayRes1080x1920; não usar15 pixels literalmente. Centro x540 y960.
+Sombra preta sem contorno: camada deslocada3px à direita e4px abaixo, blur3, texto branco nítido sobreposto. Igual à sombra do Chora no Banho.
+Blocos curtos sincronizados à fala, minúsculas por padrão com nomes próprios e siglas preservados. Sem vírgulas, pontos ou exclamações; apenas ? em perguntas. Transcrição fiel ao áudio, sem paráfrase.
+Logo branca Longevidade Podcast,345x104, x665 y60. Usar PNG original com transparência. Sem assinatura @cafecomferri.cast.
+
+ENQUADRAMENTO E CONTEÚDO
+Focar quem está falando, incluindo nas câmeras centrais. Conferir cada troca de câmera e falante. Preservar rosto inteiro e espaço confortável; não inventar imagem sincronizada quando o bruto não mostra quem fala.
+Remover respiração anterior à primeira palavra sem cortar seu início. Terminar fala e linha de raciocínio completas; preservar perguntas necessárias ao contexto. Tempos e recortes do piloto são exclusivos desse trecho, não reutilizar em novos episódios.
+Voz em primeiro plano, trilha adequada baixa com ducking e fades. Referência do piloto: voz-16LUFS, música-31LUFS antes de ducking. Conferir mixagem.
+
+CAPA
+1080x1920. Fotografia do convidado protagonista, rosto e identidade preservados. Estética editorial com fundo frio, degradê inferior azul-marinho/preto.
+Título centralizado na parte inferior, serifada elegante branca, expressão relevante em azul vivo itálico. Filete luminoso azul discreto abaixo do título. Reproduzir capa aprovada; não aplicar a tipografia condensada dos formatos2–5. Não incluir logos ou assinatura na capa.
+
+ENTREGA
+Uma pasta por corte contendo vídeo editado, capa_reels.png, transcricao.txt e legendas.srt. Verificar abertura, final, sincronismo, enquadramento e exportação. Não afirmar revisão integral por escuta quando não realizada.
+Formato aprovado: não solicitar novamente aprovação da identidade. Perguntar quantidade e formato apenas quando faltarem na solicitação.

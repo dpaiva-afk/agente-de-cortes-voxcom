@@ -1,0 +1,6 @@
+faster-whisper>=1.1,<2
+Pillow>=10,<13
+numpy>=1.26,<3
+
+av>=12
+opencv-python>=4.8

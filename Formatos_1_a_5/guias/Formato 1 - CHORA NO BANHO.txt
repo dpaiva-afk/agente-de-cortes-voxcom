@@ -1,0 +1,58 @@
+FORMATO 1 - CHORA NO BANHO
+Padrão aprovado pelo usuário em 26/10/2026
+
+INÍCIO DE TODO NOVO PODCAST
+Antes de selecionar ou editar cortes, perguntar: Quantos cortes você quer e qual formato deseja usar?
+Se a quantidade ou o formato já estiver explícito, perguntar somente o que faltar.
+Formato 1 significa este guia. Não presumir que novos podcasts terão quatro cortes.
+Apresentar os temas antes da edição e aguardar aprovação quando solicitada. Aprovações valem para o episódio em questão.
+
+SELEÇÃO E CONTEÚDO
+Selecionar trechos com gancho real, contexto e conclusão completa. Não cortar palavras, ressalvas nem a linha de raciocínio. Alongar quando necessário. Evitar sobreposição entre os cortes. Consultar os Reels existentes do perfil choranobanhocast para evitar temas repetidos quando o usuário solicitar essa comparação; comunicar limitações de acesso.
+
+VÍDEO
+Vertical 9:16, 1080 × 1920, 30 fps, MP4 H.264, áudio AAC 48 kHz.
+Usar os vídeos aprovados em Cortes_Chora_no_Banho_Revisados como referência visual.
+Distinguir câmera da convidada, câmera das entrevistadoras e câmera central. Na câmera central, recortar exatamente a pessoa que está falando. Identificar cada troca pela fala e movimento labial, não pela posição ou gestos isolados. Não assumir que a mesma entrevistadora responde sempre.
+Manter rosto inteiro, centralizado e com espaço confortável. Acompanhar deslocamentos suavemente. Evitar cortar cabelo, queixo e rostos na borda. Conferir cada mudança de câmera e cada troca de pessoa.
+O vídeo fornecido pode conter apenas uma câmera disponível por instante: não inventar outra imagem sincronizada. Se a pessoa não estiver visível, reconhecer a limitação do material.
+Logo circular original no alto à direita: referência de posição x850 y68 e dimensão170 em1080×1920, ajustável para não cobrir rostos.
+
+LEGENDAS
+Montserrat Bold branca, tamanho ASS60 em1080×1920; centro em x540 y960.
+Sem traçado/contorno. Sombra preta suave deslocada aproximadamente3px à direita e4px abaixo, blur3, com letras brancas nítidas.
+Minúsculas por padrão, inclusive no começo das frases. Preservar nomes próprios e siglas. Não capitalizar cada bloco.
+Não usar vírgula, ponto final, exclamação ou reticências. Usar apenas ? quando for pergunta.
+Blocos curtos, em geral3–5 palavras, preferencialmente uma linha; respeitar tempo da fala e leitura.
+Transcrever exatamente o que é falado. Não inventar, completar ou parafrasear palavras ambíguas. Verificar nomes, negações, interjeições, sobreposição e palavras incertas no áudio; reconhecimento automático não é verificação final.
+Correção aprovada específica: eu posso estar assim P (P maiúsculo, não pé).
+A abertura do corte anterior Mãe também chora foi aprovada como eu choro no banho, sem né anterior. Não inserir essa frase em episódios onde ela não é falada.
+
+ÁUDIO
+Escolher música adequada ao tema na pasta fornecida pelo usuário. Voz sempre em primeiro plano.
+Referência de mix: voz aproximadamente-16 LUFS; música aproximadamente-29 LUFS antes de redução adicional, com ducking durante as falas, entrada e saída suaves. Conferir por escuta, evitar clipping e competição com a voz.
+Não assumir que as mesmas quatro músicas serão ideais para todos os episódios.
+
+CAPAS
+1080×1920. Fotografia original protagonista; identidade e traços faciais preservados, pele e cabelo naturais, sem laranja forte.
+Estética editorial sofisticada, cinematográfica, feminina, intimista. Fundo chocolate/marrom profundo, âmbar discreto, sombras e vinheta suaves.
+Rosto visível; título centralizado na região central/inferior, sem cobrir olhos ou boca. Elementos dentro da área segura da grade.
+Serifada elegante estilo Didot/Bodoni, tamanho equilibrado, preferencialmente duas linhas compactas; três somente quando necessário.
+Texto principal branco #FFFFFF. Destacar apenas expressão relevante em #F2D4AC.
+Linha fina ou pequeno losango discretos são opcionais. Sem logo, infinito, ícones, caixas, stickers ou neon nas capas. A logo é para os vídeos.
+Referências aprovadas: as quatro capa_reels.png em Cortes_Chora_no_Banho_Revisados.
+
+ENTREGA E REVISÃO
+Uma pasta por corte: corte_editado.mp4, capa_reels.png, transcricao.txt e legendas.srt.
+Entregar ZIP conjunto e link para a pasta. Manter transcrição, SRT e legendas embutidas coerentes.
+Conferir abertura, conclusão e cada troca de câmera; ouvir o áudio completo, verificar legenda e pessoa falando; validar exportação1080×1920, decodificação, níveis e ausência de pontuação indevida.
+Não declarar revisão integral por escuta quando só houver análise automática ou amostragem visual.
+
+REFERÊNCIAS LOCAIS
+Vídeos e capas aprovados: C:/Users/win/Documents/Codex/2026-10-26/cha/outputs/Cortes_Chora_no_Banho_Revisados
+Logo original: C:/Users/win/Downloads/chora-no-b.png
+Músicas: C:/Users/win/Downloads/Músicas de fundo-20261026T141331Z-1-001/Músicas de fundo
+Implementação aprovada: work/revision_captions.py, work/revision_render.py e work/revision_config.py. Reutilizar o estilo, nunca os tempos, recortes ou atribuições de falante de outro episódio sem nova análise.
+
+REGRA GLOBAL DE ABERTURA — aprovada em 28/10/2026
+Em todos os formatos, remover a respiração que antecede a primeira fala do corte. Iniciar junto à primeira palavra, preservando seu início completo e a naturalidade da voz. Ajustar vídeo, áudio e tempos das legendas em conjunto e conferir a abertura antes da entrega. Não aplicar um deslocamento fixo: identificar o início real da fala em cada trecho. Esta regra vale para todos os próximos cortes.
